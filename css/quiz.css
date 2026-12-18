@@ -1,0 +1,477 @@
+.quiz-section {
+    padding: 44px 0 84px;
+    background: var(--background);
+    min-height: calc(100vh - 220px);
+}
+
+.quiz-wrapper {
+    max-width: 820px;
+}
+
+.quiz-setup-card,
+.quiz-play-card,
+.quiz-result-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-large);
+    box-shadow: var(--shadow);
+    padding: 32px;
+}
+
+/* MÀN HÌNH THIẾT LẬP */
+.setup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.setup-header h2 {
+    font-size: 22px;
+    color: var(--text);
+}
+
+.reward-chip {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--coin-bg);
+    border: 1px solid var(--coin-border);
+    color: var(--coin-text);
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.setup-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.setup-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.setup-field label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.setup-field select,
+.setup-field input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--input-bg);
+    color: var(--text);
+    font-size: 14.5px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.setup-field select:focus,
+.setup-field input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.setup-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.weak-topics-box {
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+}
+
+.weak-topics-box h3 {
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+
+.weak-topics-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.weak-topic-btn {
+    padding: 7px 13px;
+    border: 1px solid var(--warning);
+    border-radius: 999px;
+    background: var(--warning-bg);
+    color: var(--warning-text);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.weak-topic-btn:hover {
+    transform: translateY(-1px);
+}
+
+/* MÀN HÌNH LÀM BÀI KIỂU DUOLINGO */
+.play-top-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+.play-exit-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-muted);
+    color: var(--text);
+    font-size: 16px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.play-exit-btn:hover {
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+.play-progress-track {
+    flex: 1;
+    height: 14px;
+    border-radius: 999px;
+    background: var(--surface-muted);
+    overflow: hidden;
+}
+
+.play-progress-fill {
+    width: 0%;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--success), #34d399);
+    transition: width 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.play-meta-pills {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.meta-pill {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: var(--primary-light);
+    color: var(--primary);
+    font-size: 12.5px;
+    font-weight: 800;
+}
+
+.timer-pill {
+    background: var(--surface-muted);
+    color: var(--text);
+}
+
+.play-topic-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.topic-tag {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--text-light);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.combo-tag {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--streak-bg);
+    border: 1px solid var(--streak-border);
+    color: var(--streak-text);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.play-question-area h2 {
+    font-size: 22px;
+    line-height: 1.45;
+    color: var(--text);
+    margin-bottom: 24px;
+}
+
+.play-options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.play-option-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 15px 18px;
+    border: 2px solid var(--border);
+    border-bottom-width: 4px;
+    border-radius: 14px;
+    background: var(--white);
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+
+.play-option-btn:hover:not(:disabled) {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.play-option-btn.selected {
+    border-color: var(--primary);
+    background: var(--primary-light);
+    transform: translateY(-1px);
+}
+
+.play-option-btn.correct {
+    border-color: var(--success);
+    background: var(--success-bg);
+    color: var(--success-text);
+}
+
+.play-option-btn.wrong {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+    color: var(--danger-text);
+}
+
+.option-key {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    border: 1.5px solid var(--border);
+    background: var(--background);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.play-option-btn.selected .option-key {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+}
+
+.play-option-btn.correct .option-key {
+    background: var(--success);
+    border-color: var(--success);
+    color: #ffffff;
+}
+
+.play-option-btn.wrong .option-key {
+    background: var(--danger);
+    border-color: var(--danger);
+    color: #ffffff;
+}
+
+/* PHẢN HỒI ĐÚNG / SAI */
+.play-feedback-bar {
+    padding: 16px 18px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+}
+
+.play-feedback-bar.is-correct {
+    background: var(--success-bg);
+    border-color: var(--success);
+    color: var(--success-text);
+}
+
+.play-feedback-bar.is-wrong {
+    background: var(--danger-bg);
+    border-color: var(--danger);
+    color: var(--danger-text);
+}
+
+.feedback-main strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.feedback-main p {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.55;
+}
+
+.feedback-citation {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    background: var(--white);
+    border: 1px dashed var(--border);
+    font-size: 12.5px;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.play-footer-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.play-action-btn {
+    min-width: 210px;
+    border-bottom: 4px solid var(--primary-dark);
+}
+
+.play-action-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* MÀN HÌNH KẾT QUẢ */
+.quiz-result-card {
+    text-align: center;
+}
+
+.result-badge {
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.quiz-result-card h2 {
+    font-size: 28px;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+.result-subtitle {
+    color: var(--text-light);
+    font-size: 15px;
+    margin-bottom: 26px;
+}
+
+.result-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.metric-box {
+    padding: 16px 12px;
+    border-radius: 14px;
+    background: var(--background);
+    border: 1px solid var(--border);
+}
+
+.metric-box span {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.metric-box strong {
+    font-size: 22px;
+    color: var(--text);
+}
+
+.reward-metric {
+    background: var(--coin-bg);
+    border-color: var(--coin-border);
+}
+
+.reward-metric strong {
+    color: var(--coin-text);
+}
+
+.result-review-list {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.review-item {
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--success);
+}
+
+.review-item.wrong {
+    border-left-color: var(--danger);
+}
+
+.review-item h4 {
+    font-size: 14.5px;
+    color: var(--text);
+    margin-bottom: 5px;
+}
+
+.review-item p {
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+.result-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+@media (max-width: 700px) {
+    .quiz-setup-card,
+    .quiz-play-card,
+    .quiz-result-card {
+        padding: 22px 18px;
+    }
+
+    .setup-grid,
+    .result-metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .play-question-area h2 {
+        font-size: 19px;
+    }
+
+    .play-action-btn,
+    .setup-actions .btn,
+    .result-actions .btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,245 @@
+[
+  {
+    "id": "log-1797324150679-870",
+    "timestamp": "2026-12-15T08:42:30.679Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "CREATE_USER",
+    "target": "trunghautranho@gmail.com",
+    "detail": "Cấp tài khoản mới với vai trò student"
+  },
+  {
+    "id": "log-1797324101487-256",
+    "timestamp": "2026-12-15T08:41:41.487Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1797231616924-146",
+    "timestamp": "2026-12-14T07:00:16.924Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1797231613584-813",
+    "timestamp": "2026-12-14T07:00:13.584Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795422063978-223",
+    "timestamp": "2026-11-23T08:21:03.978Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795294842355-935",
+    "timestamp": "2026-11-21T21:00:42.355Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "UPDATE_USER",
+    "target": "trunghautranho5@gmail.com",
+    "detail": "Trạng thái: active → suspended"
+  },
+  {
+    "id": "log-1795294833694-778",
+    "timestamp": "2026-11-21T21:00:33.694Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "CREATE_USER",
+    "target": "trunghautranho5@gmail.com",
+    "detail": "Cấp tài khoản mới với vai trò student"
+  },
+  {
+    "id": "log-1795294793575-807",
+    "timestamp": "2026-11-21T20:59:53.575Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "UPDATE_CONFIG",
+    "target": "system_config",
+    "detail": "Model: gemini-3.8-flash | Ngưỡng kiểm chứng: 70%/40% | Trần điểm: 200"
+  },
+  {
+    "id": "log-1795294761035-729",
+    "timestamp": "2026-11-21T20:59:21.035Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791274290352-BaiTapNhom5_Chuong5.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294756615-397",
+    "timestamp": "2026-11-21T20:59:16.615Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791184957512-1.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294751175-464",
+    "timestamp": "2026-11-21T20:59:11.175Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791274358183-Ngã ba Đồng Lộc – Khúc tráng ca của tuổi trẻ Việt Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294746142-847",
+    "timestamp": "2026-11-21T20:59:06.142Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791184975994-NgÃ£ ba Äá»ng Lá»c â KhÃºc trÃ¡ng ca cá»§a tuá»i tráº» Viá»t Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294741094-920",
+    "timestamp": "2026-11-21T20:59:01.094Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791185042533-NgÃ£ ba Äá»ng Lá»c â KhÃºc trÃ¡ng ca cá»§a tuá»i tráº» Viá»t Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294735589-531",
+    "timestamp": "2026-11-21T20:58:55.589Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791185148899-NgÃ£ ba Äá»ng Lá»c â KhÃºc trÃ¡ng ca cá»§a tuá»i tráº» Viá»t Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294730490-55",
+    "timestamp": "2026-11-21T20:58:50.490Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791185111418-NgÃ£ ba Äá»ng Lá»c â KhÃºc trÃ¡ng ca cá»§a tuá»i tráº» Viá»t Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795294725469-124",
+    "timestamp": "2026-11-21T20:58:45.469Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791185259784-ThÃ nh Äiá»n Háº£i â NÆ¡i má» Äáº§u báº£n anh hÃ¹ng ca giá»¯ nÆ°á»c cá»§a quÃ¢n dÃ¢n ÄÃ  Náºµng.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795293836755-148",
+    "timestamp": "2026-11-21T20:43:56.755Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795293725751-865",
+    "timestamp": "2026-11-21T20:42:05.751Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795293473660-143",
+    "timestamp": "2026-11-21T20:37:53.660Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795293339763-350",
+    "timestamp": "2026-11-21T20:35:39.763Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795292283853-930",
+    "timestamp": "2026-11-21T20:18:03.853Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "UPDATE_CONFIG",
+    "target": "system_config",
+    "detail": "Model: gemini-2.5-flash | Ngưỡng kiểm chứng: 70%/40% | Trần điểm: 200"
+  },
+  {
+    "id": "log-1795292240379-97",
+    "timestamp": "2026-11-21T20:17:20.379Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "DELETE_DOCUMENT",
+    "target": "1791185266533-NgÃ£ ba Äá»ng Lá»c â KhÃºc trÃ¡ng ca cá»§a tuá»i tráº» Viá»t Nam.docx",
+    "detail": "Xóa tài liệu khỏi bộ nhớ máy chủ"
+  },
+  {
+    "id": "log-1795292196232-155",
+    "timestamp": "2026-11-21T20:16:36.232Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795292195338-989",
+    "timestamp": "2026-11-21T20:16:35.338Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795292194381-290",
+    "timestamp": "2026-11-21T20:16:34.381Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795292192129-956",
+    "timestamp": "2026-11-21T20:16:32.129Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  },
+  {
+    "id": "log-1795292180846-13",
+    "timestamp": "2026-11-21T20:16:20.846Z",
+    "actorEmail": "admin@ailearning.vn",
+    "actorRole": "super_admin",
+    "action": "ADMIN_LOGIN",
+    "target": "admin@ailearning.vn",
+    "detail": "Đăng nhập cổng quản trị"
+  }
+]

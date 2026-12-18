@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Learning Assistant - Learn with Evidence. Grow with AI.">
+    <meta name="author" content="Trần Hồ Trung Hậu">
+    <title>AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">LEARN WITH EVIDENCE • GROW WITH AI</span>
+
+                    <h1 class="hero-title">
+                        Học tập có căn cứ
+                        <span>bứt phá cùng AI</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Tra cứu kiến thức chuẩn hóa cho mọi trình độ, đối chiếu bằng chứng trực tiếp từ tài liệu và giữ chuỗi học tập đổi ưu đãi.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="documents.html" class="btn btn-primary btn-large">Tài liệu học tập</a>
+                        <a href="chatbot.html" class="btn btn-outline btn-large">Trợ lý AI</a>
+                    </div>
+                </div>
+
+                <div class="hero-illustration">
+                    <div class="ai-card">
+                        <div class="ai-card-header">
+                            <div class="ai-avatar">AI</div>
+                            <div class="ai-card-title">
+                                <h3>Thẻ Tri thức Chuẩn hóa</h3>
+                                <div class="ai-card-badges">
+                                    <span class="badge-verified">🟢 Đủ căn cứ • 96%</span>
+                                    <span class="badge-level">🌱 Người mới</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="preview-block">
+                            <div class="preview-block-label">HIỂU NHANH</div>
+                            <p>
+                                <strong>API</strong> giống như người phục vụ: nhận yêu cầu từ người dùng, chuyển vào Server xử lý và trả kết quả về.
+                            </p>
+                        </div>
+
+                        <div class="preview-evidence">
+                            <span class="citation-tag">📄 Giáo trình Web • #C4</span>
+                            <span class="evidence-quote">“API là cầu nối chuẩn hóa trao đổi dữ liệu giữa Client và Server...”</span>
+                        </div>
+
+                        <div class="preview-microcheck" id="heroMiniQuiz">
+                            <div class="microcheck-head">
+                                <span>MICRO-CHECK</span>
+                                <span class="reward-tag">+10 🪙</span>
+                            </div>
+                            <p class="microcheck-question">Thành phần nào xử lý dữ liệu yêu cầu?</p>
+                            <div class="microcheck-options">
+                                <button type="button" class="mc-option" data-correct="true">A. Server</button>
+                                <button type="button" class="mc-option" data-correct="false">B. Trình duyệt</button>
+                            </div>
+                            <p class="microcheck-feedback" id="heroMiniFeedback" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Tài liệu</h3>
+                        <p>Tải PDF/DOCX, trích xuất văn bản và chia đoạn tự động.</p>
+                        <a href="documents.html" class="feature-link">Mở tài liệu →</a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Trợ lý AI</h3>
+                        <p>Trả lời chuẩn 5 khối kèm đối chiếu nguồn gốc độc lập.</p>
+                        <a href="chatbot.html" class="feature-link">Mở trợ lý AI →</a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">📝</div>
+                        <h3>Quiz &amp; Ôn tập</h3>
+                        <p>Sinh câu hỏi từ tài liệu và lặp lại ngắt quãng SM-2.</p>
+                        <a href="quiz.html" class="feature-link">Làm Quiz →</a>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon">🎁</div>
+                        <h3>Chuỗi &amp; Ưu đãi</h3>
+                        <p>Giữ chuỗi học tập, tích EduCoins đổi mã giảm giá.</p>
+                        <a href="rewards.html" class="feature-link">Đổi thưởng →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners">
+            <div class="container">
+                <div class="partner-strip">
+                    <h3>Đối tác ưu đãi EduCoins</h3>
+                    <div class="partner-logos">
+                        <a href="rewards.html" class="partner-badge">☕ Highlands Coffee</a>
+                        <a href="rewards.html" class="partner-badge">🛍️ Shopee</a>
+                        <a href="rewards.html" class="partner-badge">📖 Fahasa</a>
+                        <a href="rewards.html" class="partner-badge">🛵 GrabFood</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">AI</span>
+                    <span class="logo-text">AI Learning Assistant</span>
+                </a>
+                <p>Learn with Evidence. Grow with AI.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Chức năng</h3>
+                <a href="index.html">Trang chủ</a>
+                <a href="documents.html">Tài liệu</a>
+                <a href="chatbot.html">Trợ lý AI</a>
+                <a href="quiz.html">Quiz</a>
+                <a href="rewards.html">Đổi thưởng</a>
+                <a href="statistics.html">Thống kê</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Tài khoản</h3>
+                <a href="login.html">Đăng nhập</a>
+                <a href="register.html">Đăng ký</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

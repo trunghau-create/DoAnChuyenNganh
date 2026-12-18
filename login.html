@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đăng nhập AI Learning Assistant.">
+    <title>Đăng nhập | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                <span class="theme-toggle-track">
+                    <span class="theme-toggle-thumb"></span>
+                </span>
+                <span class="theme-toggle-label">Sáng</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="auth-page" id="authPage" data-stage-open="false" data-lamp-mood="warm" data-day-mood="gold">
+        <div class="stage-ambient-beam" aria-hidden="true"></div>
+
+        <div class="auth-stage">
+
+            <!-- SÂN KHẤU TƯƠNG TÁC: TỐI (KÉO ĐÈN BÀN) / SÁNG (KÉO RÈM NẮNG + AI BOT) -->
+            <section class="auth-visual-stage" aria-label="Tương tác ánh sáng">
+
+                <!-- CHẾ ĐỘ TỐI: ĐÈN BÀN -->
+                <div class="scene-dark-lamp">
+                    <div class="lamp-wrapper">
+                        <svg class="lamp-svg" viewBox="0 0 340 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="lampConeGrad" x1="175" y1="150" x2="295" y2="410" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="var(--lamp-color)" stop-opacity="0.52" />
+                                    <stop offset="55%" stop-color="var(--lamp-color)" stop-opacity="0.16" />
+                                    <stop offset="100%" stop-color="var(--lamp-color)" stop-opacity="0" />
+                                </linearGradient>
+                                <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+                                    <stop offset="45%" stop-color="var(--lamp-color)" stop-opacity="0.95" />
+                                    <stop offset="100%" stop-color="var(--lamp-color)" stop-opacity="0" />
+                                </radialGradient>
+                                <linearGradient id="metalArm" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#64748b" />
+                                    <stop offset="50%" stop-color="#334155" />
+                                    <stop offset="100%" stop-color="#1e293b" />
+                                </linearGradient>
+                                <linearGradient id="shadeGrad" x1="130" y1="85" x2="255" y2="175" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#334155" />
+                                    <stop offset="60%" stop-color="#1e293b" />
+                                    <stop offset="100%" stop-color="#0f172a" />
+                                </linearGradient>
+                            </defs>
+
+                            <ellipse cx="148" cy="378" rx="110" ry="18" fill="#020617" opacity="0.65" />
+                            <ellipse class="lamp-desk-glow" cx="210" cy="376" rx="120" ry="22" fill="var(--lamp-color)" />
+                            <polygon class="lamp-cone" points="145,170 250,145 340,410 75,410" fill="url(#lampConeGrad)" />
+
+                            <g class="lamp-dust">
+                                <circle cx="178" cy="235" r="2.2" fill="var(--lamp-color)" />
+                                <circle cx="235" cy="265" r="1.8" fill="#ffffff" />
+                                <circle cx="205" cy="305" r="2.5" fill="var(--lamp-color)" />
+                                <circle cx="265" cy="330" r="1.7" fill="#ffffff" />
+                                <circle cx="152" cy="295" r="1.6" fill="var(--lamp-color)" />
+                            </g>
+
+                            <path d="M72 372 C72 356, 178 356, 178 372 L178 380 C178 388, 72 388, 72 380 Z" fill="#1e293b" stroke="#475569" stroke-width="2" />
+                            <path d="M120 360 L78 232 L148 118" stroke="url(#metalArm)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                            <circle cx="78" cy="232" r="10" fill="#334155" stroke="#94a3b8" stroke-width="2" />
+                            <circle cx="148" cy="118" r="9" fill="#334155" stroke="#94a3b8" stroke-width="2" />
+
+                            <g class="pull-cord-group" id="lampCord" role="button" tabindex="0" aria-label="Kéo dây bật tắt đèn bàn">
+                                <line id="lampCordLine" x1="176" y1="168" x2="176" y2="258" stroke="#cbd5e1" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round" />
+                                <g id="lampCordKnob">
+                                    <circle cx="176" cy="266" r="11" fill="var(--lamp-color)" stroke="#f8fafc" stroke-width="2.5" />
+                                    <circle cx="173" cy="263" r="3" fill="#ffffff" opacity="0.7" />
+                                </g>
+                            </g>
+
+                            <circle class="lamp-bulb-halo" cx="198" cy="162" r="36" fill="url(#bulbGlow)" />
+                            <circle class="lamp-bulb" cx="198" cy="162" r="14" fill="#475569" />
+
+                            <g id="lampShadeTrigger" style="cursor: pointer;">
+                                <path d="M142 108 L194 94 L258 148 L138 176 Z" fill="url(#shadeGrad)" stroke="#64748b" stroke-width="2" stroke-linejoin="round" />
+                                <ellipse cx="198" cy="162" rx="60" ry="12" transform="rotate(-13 198 162)" fill="#0f172a" stroke="#475569" stroke-width="2" />
+                                <ellipse class="lamp-inner-glow" cx="198" cy="162" rx="54" ry="9" transform="rotate(-13 198 162)" fill="var(--lamp-color)" />
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="mood-switcher">
+                        <button type="button" class="mood-btn active" data-lamp-mood="warm">
+                            <span class="mood-dot" style="background:#fbbf24;"></span> Vàng ấm
+                        </button>
+                        <button type="button" class="mood-btn" data-lamp-mood="indigo">
+                            <span class="mood-dot" style="background:#818cf8;"></span> Indigo
+                        </button>
+                        <button type="button" class="mood-btn" data-lamp-mood="emerald">
+                            <span class="mood-dot" style="background:#34d399;"></span> Emerald
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CHẾ ĐỘ SÁNG: CỬA SỔ KÉO RÈM + AI STUDY BOT -->
+                <div class="scene-light-window">
+                    <div class="window-wrapper">
+                        <svg class="window-svg" viewBox="0 0 340 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="var(--sky-top)" />
+                                    <stop offset="100%" stop-color="var(--sky-bottom)" />
+                                </linearGradient>
+                                <linearGradient id="sunBeamGrad" x1="160" y1="90" x2="340" y2="380" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="var(--sun-color)" stop-opacity="0.48" />
+                                    <stop offset="65%" stop-color="var(--sun-color)" stop-opacity="0.14" />
+                                    <stop offset="100%" stop-color="var(--sun-color)" stop-opacity="0" />
+                                </linearGradient>
+                                <linearGradient id="blindFabric" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#f8fafc" />
+                                    <stop offset="100%" stop-color="#e2e8f0" />
+                                </linearGradient>
+                                <clipPath id="windowGlassClip">
+                                    <rect x="44" y="42" width="236" height="264" rx="14" />
+                                </clipPath>
+                            </defs>
+
+                            <rect x="30" y="28" width="264" height="292" rx="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="4" />
+
+                            <g clip-path="url(#windowGlassClip)">
+                                <rect x="44" y="42" width="236" height="264" fill="url(#skyGrad)" />
+
+                                <g class="window-sun" transform="translate(218, 102)">
+                                    <g class="sun-rays">
+                                        <line x1="0" y1="-44" x2="0" y2="-32" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="0" y1="32" x2="0" y2="44" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="-44" y1="0" x2="-32" y2="0" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="32" y1="0" x2="44" y2="0" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="-31" y1="-31" x2="-22" y2="-22" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="22" y1="22" x2="31" y2="31" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="31" y1="-31" x2="22" y2="-22" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                        <line x1="-22" y1="22" x2="-31" y2="31" stroke="var(--sun-color)" stroke-width="4" stroke-linecap="round" />
+                                    </g>
+                                    <circle cx="0" cy="0" r="24" fill="var(--sun-color)" />
+                                    <circle cx="0" cy="0" r="18" fill="#fef08a" opacity="0.85" />
+                                </g>
+
+                                <g class="window-cloud cloud-1" opacity="0.92">
+                                    <path d="M68 122 C68 112, 78 106, 88 110 C94 98, 114 98, 120 110 C130 108, 138 116, 136 124 Z" fill="#ffffff" />
+                                </g>
+                                <g class="window-cloud cloud-2" opacity="0.8">
+                                    <path d="M168 176 C168 169, 176 164, 184 167 C189 158, 204 158, 209 167 C216 165, 223 171, 221 178 Z" fill="#ffffff" />
+                                </g>
+
+                                <path d="M40 282 Q115 232 195 268 T288 258 L288 312 L40 312 Z" fill="var(--hill-back)" opacity="0.55" />
+                                <path d="M40 296 Q140 258 288 288 L288 312 L40 312 Z" fill="var(--hill-front)" opacity="0.75" />
+
+                                <line x1="162" y1="42" x2="162" y2="306" stroke="#ffffff" stroke-width="3" opacity="0.65" />
+                                <line x1="44" y1="176" x2="280" y2="176" stroke="#ffffff" stroke-width="3" opacity="0.65" />
+
+                                <g class="roller-blind" id="blindCurtain" style="cursor: pointer;">
+                                    <rect x="44" y="42" width="236" height="252" fill="url(#blindFabric)" />
+                                    <line x1="44" y1="78" x2="280" y2="78" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <line x1="44" y1="114" x2="280" y2="114" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <line x1="44" y1="150" x2="280" y2="150" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <line x1="44" y1="186" x2="280" y2="186" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <line x1="44" y1="222" x2="280" y2="222" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <line x1="44" y1="258" x2="280" y2="258" stroke="#cbd5e1" stroke-width="1.5" />
+                                    <rect x="44" y="286" width="236" height="10" rx="5" fill="#94a3b8" />
+                                </g>
+                            </g>
+
+                            <rect x="26" y="24" width="272" height="22" rx="11" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2" />
+                            <polygon class="window-sunbeam" points="160,80 280,100 340,395 140,395" fill="url(#sunBeamGrad)" />
+
+                            <g class="pull-cord-group" id="blindCord" role="button" tabindex="0" aria-label="Kéo dây mở rèm cửa sổ">
+                                <line id="blindCordLine" x1="304" y1="44" x2="304" y2="230" stroke="#94a3b8" stroke-width="2.8" stroke-dasharray="5 3" stroke-linecap="round" />
+                                <g id="blindCordKnob">
+                                    <rect x="294" y="228" width="20" height="28" rx="10" fill="var(--primary)" stroke="#ffffff" stroke-width="2.5" />
+                                    <circle cx="304" cy="242" r="3" fill="#ffffff" />
+                                </g>
+                            </g>
+
+                            <rect x="18" y="314" width="288" height="18" rx="9" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2.5" />
+
+                            <g class="ai-mascot" id="aiMascot" transform="translate(108, 250)">
+                                <g class="mascot-zzz">
+                                    <text x="92" y="14" fill="#64748b" font-size="14" font-weight="800">z</text>
+                                    <text x="104" y="2" fill="#64748b" font-size="17" font-weight="800">Z</text>
+                                </g>
+                                <ellipse cx="54" cy="68" rx="34" ry="7" fill="#94a3b8" opacity="0.35" />
+                                <line x1="54" y1="6" x2="54" y2="-10" stroke="#4f46e5" stroke-width="4" stroke-linecap="round" />
+                                <circle cx="54" cy="-14" r="6" fill="#06b6d4" />
+                                <rect x="14" y="6" width="80" height="60" rx="24" fill="#ffffff" stroke="#4f46e5" stroke-width="3.5" />
+                                <rect x="24" y="17" width="60" height="36" rx="14" fill="#1e293b" />
+
+                                <g class="mascot-eyes-sleep">
+                                    <path d="M35 35 Q41 40 47 35" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" fill="none" />
+                                    <path d="M61 35 Q67 40 73 35" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="round" fill="none" />
+                                </g>
+
+                                <g class="mascot-eyes-awake">
+                                    <circle cx="41" cy="34" r="7.5" fill="#e0f2fe" />
+                                    <circle cx="67" cy="34" r="7.5" fill="#e0f2fe" />
+                                    <g class="mascot-pupils" id="mascotPupils">
+                                        <circle cx="41" cy="34" r="3.6" fill="#0f172a" />
+                                        <circle cx="42.5" cy="32.5" r="1.3" fill="#ffffff" />
+                                        <circle cx="67" cy="34" r="3.6" fill="#0f172a" />
+                                        <circle cx="68.5" cy="32.5" r="1.3" fill="#ffffff" />
+                                    </g>
+                                    <path d="M47 45 Q54 50 61 45" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" fill="none" />
+                                </g>
+
+                                <g class="mascot-hand hand-left">
+                                    <rect x="6" y="42" width="22" height="16" rx="8" fill="#4f46e5" stroke="#ffffff" stroke-width="2" />
+                                </g>
+                                <g class="mascot-hand hand-right">
+                                    <rect x="80" y="42" width="22" height="16" rx="8" fill="#4f46e5" stroke="#ffffff" stroke-width="2" />
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <div class="mood-switcher">
+                        <button type="button" class="mood-btn active" data-day-mood="gold">
+                            <span class="mood-dot" style="background:#f59e0b;"></span> Bình minh
+                        </button>
+                        <button type="button" class="mood-btn" data-day-mood="sky">
+                            <span class="mood-dot" style="background:#3b82f6;"></span> Trời xanh
+                        </button>
+                        <button type="button" class="mood-btn" data-day-mood="mint">
+                            <span class="mood-dot" style="background:#10b981;"></span> Xanh dịu
+                        </button>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- FORM ĐĂNG NHẬP -->
+            <div class="auth-container" id="authContainer">
+
+                <div class="auth-header">
+                    <div class="auth-icon">🤖</div>
+                    <h1>Đăng nhập</h1>
+                    <p>Tiếp tục hành trình học tập cùng AI.</p>
+                </div>
+
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Nhập email của bạn"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-label-row">
+                            <label for="password">Mật khẩu</label>
+                            <a href="#" class="forgot-password">Quên mật khẩu?</a>
+                        </div>
+
+                        <div class="password-field">
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Nhập mật khẩu"
+                                autocomplete="current-password"
+                                required
+                            >
+                            <button type="button" class="toggle-password" aria-label="Hiện hoặc ẩn mật khẩu">👁️</button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember" name="remember">
+                            <span>Ghi nhớ đăng nhập</span>
+                        </label>
+                    </div>
+
+                    <p id="loginMessage" class="auth-message" aria-live="polite"></p>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="loginButton">
+                        Đăng nhập
+                    </button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+                </div>
+
+                <div class="back-home">
+                    <a href="index.html">← Quay lại trang chủ</a>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/auth-stage.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>

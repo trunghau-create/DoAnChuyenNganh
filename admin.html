@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng Quản trị Doanh nghiệp | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar">
+            <div class="admin-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">AI</span>
+                    <span class="logo-text">Admin Console</span>
+                </a>
+                <span class="role-chip" id="adminRoleChip">SUPER ADMIN</span>
+            </div>
+
+            <nav class="admin-nav" id="adminNav">
+                <button type="button" class="admin-nav-item active" data-section="overview">
+                    <span>📊</span> Tổng quan điều hành
+                </button>
+                <button type="button" class="admin-nav-item" data-section="users" data-roles="super_admin">
+                    <span>👥</span> Nhân sự &amp; Người dùng
+                </button>
+                <button type="button" class="admin-nav-item" data-section="campaigns" data-roles="super_admin,partner_manager">
+                    <span>🎁</span> Đối tác &amp; Kho Voucher
+                </button>
+                <button type="button" class="admin-nav-item" data-section="documents" data-roles="super_admin,content_manager">
+                    <span>📚</span> Học liệu máy chủ
+                </button>
+                <button type="button" class="admin-nav-item" data-section="config" data-roles="super_admin">
+                    <span>⚙️</span> Cấu hình AI &amp; Hệ thống
+                </button>
+                <button type="button" class="admin-nav-item" data-section="audit" data-roles="super_admin">
+                    <span>🛡️</span> Nhật ký kiểm toán
+                </button>
+            </nav>
+
+            <div class="admin-sidebar-footer">
+                <div class="admin-profile">
+                    <strong id="adminNameDisplay">Quản trị viên</strong>
+                    <span id="adminEmailDisplay">admin@ailearning.vn</span>
+                </div>
+                <div class="admin-footer-actions">
+                    <a href="index.html" class="btn btn-outline btn-sm">← Về trang học</a>
+                    <button type="button" class="btn btn-outline btn-sm" id="adminLogoutBtn">Đăng xuất</button>
+                </div>
+            </div>
+        </aside>
+
+        <div class="admin-main">
+
+            <header class="admin-topbar">
+                <div>
+                    <h1 id="sectionTitle">Tổng quan điều hành</h1>
+                    <p id="sectionSubtitle">Giám sát toàn bộ hệ thống, nhân sự, đối tác và chính sách AI</p>
+                </div>
+
+                <div class="admin-topbar-right">
+                    <button type="button" class="btn btn-outline btn-sm" id="refreshAdminBtn">🔄 Làm mới</button>
+                    <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                        <span class="theme-toggle-track">
+                            <span class="theme-toggle-thumb"></span>
+                        </span>
+                        <span class="theme-toggle-label">Sáng</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="admin-content">
+
+                <section class="admin-section active" id="sec-overview">
+                    <div class="kpi-grid">
+                        <article class="kpi-card">
+                            <span class="kpi-label">Tổng người dùng</span>
+                            <strong id="kpiUsers">0</strong>
+                            <small id="kpiUsersSub">0 hoạt động • 0 nhân sự</small>
+                        </article>
+                        <article class="kpi-card">
+                            <span class="kpi-label">Học liệu trên máy chủ</span>
+                            <strong id="kpiDocs">0</strong>
+                            <small id="kpiDocsSub">0 MB lưu trữ</small>
+                        </article>
+                        <article class="kpi-card">
+                            <span class="kpi-label">Kho mã Voucher đối tác</span>
+                            <strong id="kpiVouchers">0</strong>
+                            <small id="kpiVouchersSub">0 chiến dịch đang chạy</small>
+                        </article>
+                        <article class="kpi-card">
+                            <span class="kpi-label">Mô hình AI đang chạy</span>
+                            <strong id="kpiModel">-</strong>
+                            <small id="kpiSystemStatus">Hệ thống hoạt động bình thường</small>
+                        </article>
+                    </div>
+
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Hoạt động quản trị gần nhất</h2>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Thời gian</th>
+                                        <th>Người thực hiện</th>
+                                        <th>Hành động</th>
+                                        <th>Đối tượng</th>
+                                        <th>Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="overviewLogsBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="admin-section" id="sec-users">
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Cấp tài khoản nhân sự / học viên mới</h2>
+                        </div>
+                        <form id="createUserForm" class="inline-form-grid">
+                            <input type="text" id="newUserName" placeholder="Họ và tên" required>
+                            <input type="email" id="newUserEmail" placeholder="Email đăng nhập" required>
+                            <input type="password" id="newUserPass" placeholder="Mật khẩu (≥ 8 ký tự)" minlength="8" required>
+                            <select id="newUserRole">
+                                <option value="student">Học viên (student)</option>
+                                <option value="content_manager">Quản lý học liệu (content_manager)</option>
+                                <option value="partner_manager">Quản lý đối tác (partner_manager)</option>
+                                <option value="super_admin">Quản trị cấp cao (super_admin)</option>
+                            </select>
+                            <button type="submit" class="btn btn-primary btn-sm">+ Tạo tài khoản</button>
+                        </form>
+                    </div>
+
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Danh sách tài khoản &amp; Phân quyền RBAC</h2>
+                            <input type="search" id="userSearchInput" class="admin-search" placeholder="Tìm theo tên hoặc email...">
+                        </div>
+                        <div class="table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tài khoản</th>
+                                        <th>Vai trò</th>
+                                        <th>Trạng thái</th>
+                                        <th>EduCoins / Chuỗi</th>
+                                        <th>Thao tác quản trị</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="usersTableBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="admin-section" id="sec-campaigns">
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Tạo chiến dịch ưu đãi đối tác mới</h2>
+                        </div>
+                        <form id="createCampaignForm" class="campaign-form-grid">
+                            <div class="cmp-field">
+                                <label for="cmpBrand">Đối tác / Loại voucher</label>
+                                <select id="cmpBrand">
+                                    <option value="highlands|Highlands Coffee|☕">☕ Highlands Coffee</option>
+                                    <option value="shopee|Shopee|🛍️">🛍️ Shopee</option>
+                                    <option value="fahasa|Fahasa|📖">📖 Fahasa</option>
+                                    <option value="grab|GrabFood|🛵">🛵 GrabFood</option>
+                                    <option value="custom">➕ Đối tác / Voucher khác (tự nhập)...</option>
+                                </select>
+                            </div>
+
+                            <div class="cmp-field">
+                                <label for="cmpTitle">Tên ưu đãi</label>
+                                <input type="text" id="cmpTitle" placeholder="VD: Giảm 35K đơn từ 99K" required>
+                            </div>
+
+                            <div id="customBrandFields" class="custom-brand-row span-2" hidden>
+                                <div class="cmp-field">
+                                    <label for="cmpCustomBrandName">Tên đối tác / loại voucher mới</label>
+                                    <input type="text" id="cmpCustomBrandName" placeholder="VD: Phúc Long, CGV, Khóa học IELTS...">
+                                </div>
+                                <div class="cmp-field">
+                                    <label for="cmpCustomIcon">Biểu tượng (Emoji, mặc định 🎁)</label>
+                                    <input type="text" id="cmpCustomIcon" placeholder="VD: 🧋, 🎬, 🎓, 🎁" maxlength="6">
+                                </div>
+                            </div>
+
+                            <div class="cmp-field">
+                                <label for="cmpCost">Giá đổi (EduCoins)</label>
+                                <input type="number" id="cmpCost" placeholder="VD: 150" value="150" min="10" required>
+                            </div>
+
+                            <div class="cmp-field">
+                                <label for="cmpStreak">Chuỗi ngày tối thiểu (Streak)</label>
+                                <input type="number" id="cmpStreak" placeholder="VD: 3" value="3" min="0" required>
+                            </div>
+
+                            <div class="cmp-field">
+                                <label for="cmpValidDays">Hạn sử dụng sau khi đổi (ngày)</label>
+                                <input type="number" id="cmpValidDays" placeholder="VD: 30" value="30" min="1" max="365" required>
+                            </div>
+
+                            <div class="cmp-field">
+                                <label for="cmpDesc">Điều kiện áp dụng</label>
+                                <input type="text" id="cmpDesc" placeholder="VD: Áp dụng toàn quốc cho đơn hàng từ 99.000đ">
+                            </div>
+
+                            <div class="cmp-field span-2">
+                                <label for="cmpCodes">Danh sách mã voucher nạp sẵn (có thể để trống rồi bấm sinh nhanh sau)</label>
+                                <textarea id="cmpCodes" rows="2" placeholder="Mỗi mã 1 dòng hoặc ngăn cách dấu phẩy (VD: PL-AB12, PL-CD34)"></textarea>
+                            </div>
+
+                            <div class="span-2">
+                                <button type="submit" class="btn btn-primary btn-sm">+ Phát hành chiến dịch</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Quản lý chiến dịch &amp; Nạp lô mã</h2>
+                        </div>
+                        <div class="campaigns-admin-list" id="campaignsAdminList"></div>
+                    </div>
+                </section>
+
+                <section class="admin-section" id="sec-documents">
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Tài liệu lưu trữ trên máy chủ</h2>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Tên tệp lưu trữ</th>
+                                        <th>Định dạng</th>
+                                        <th>Dung lượng</th>
+                                        <th>Thời gian tải</th>
+                                        <th>Thao tác</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="docsTableBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="admin-section" id="sec-config">
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Chính sách AI, Kiểm chứng &amp; Kinh tế điểm</h2>
+                        </div>
+                        <form id="systemConfigForm" class="config-form-grid">
+                            <div class="cfg-field">
+                                <label for="cfgAiModel">Mô hình Gemini (chọn hoặc gõ mã model bất kỳ)</label>
+                                <input type="text" id="cfgAiModel" list="aiModelPresets" placeholder="VD: gemini-3.5-flash-lite hoặc gemini-4-hydrogen...">
+                                <datalist id="aiModelPresets">
+                                    <option value="gemini-3.5-flash-lite"></option>
+                                    <option value="gemini-3.8-flash"></option>
+                                    <option value="gemini-4-hydrogen"></option>
+                                </datalist>
+                            </div>
+
+                            <div class="cfg-field">
+                                <label for="cfgDailyCap">Trần EduCoins tối đa / ngày (Anti-Cheat)</label>
+                                <input type="number" id="cfgDailyCap" min="50" max="1000">
+                            </div>
+
+                            <div class="cfg-field">
+                                <label for="cfgSupported">Ngưỡng kiểm chứng "Đủ căn cứ" (%)</label>
+                                <input type="number" id="cfgSupported" min="50" max="95">
+                            </div>
+
+                            <div class="cfg-field">
+                                <label for="cfgPartial">Ngưỡng kiểm chứng "Một phần" (%)</label>
+                                <input type="number" id="cfgPartial" min="15" max="69">
+                            </div>
+
+                            <div class="cfg-field">
+                                <label for="cfgMaxUpload">Dung lượng tải tệp tối đa (MB)</label>
+                                <input type="number" id="cfgMaxUpload" min="1" max="50">
+                            </div>
+
+                            <div class="cfg-toggles">
+                                <label class="cfg-check">
+                                    <input type="checkbox" id="cfgOpenKnowledge">
+                                    <span>Cho phép chế độ Tra cứu Kiến thức mở</span>
+                                </label>
+                                <label class="cfg-check">
+                                    <input type="checkbox" id="cfgMaintenance">
+                                    <span>Bật chế độ Bảo trì hệ thống</span>
+                                </label>
+                            </div>
+
+                            <div class="span-2">
+                                <button type="submit" class="btn btn-primary">💾 Lưu cấu hình hệ thống</button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+
+                <section class="admin-section" id="sec-audit">
+                    <div class="admin-panel">
+                        <div class="panel-head">
+                            <h2>Nhật ký kiểm toán toàn hệ thống (Audit Trail)</h2>
+                        </div>
+                        <div class="table-wrap">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Thời gian</th>
+                                        <th>Người thực hiện</th>
+                                        <th>Vai trò</th>
+                                        <th>Hành động</th>
+                                        <th>Đối tượng</th>
+                                        <th>Chi tiết</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="auditTableBody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

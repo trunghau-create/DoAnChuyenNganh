@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Thống kê tiến độ học tập và phân tích lỗ hổng kiến thức SM-2 - AI Learning Assistant.">
+    <title>Thống kê | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/statistics.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link active">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-badge">📊 PHÂN TÍCH HỌC TẬP</span>
+                <h1>Thống kê &amp; Lộ trình ôn tập</h1>
+                <p>Theo dõi tiến độ thực tế, mức độ nắm vững từng chủ đề và lịch ôn tập lặp lại ngắt quãng SM-2.</p>
+            </div>
+        </section>
+
+        <section class="statistics-section">
+            <div class="container">
+
+                <!-- 4 CHỈ SỐ TỔNG QUAN -->
+                <div class="statistics-grid">
+                    <article class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div>
+                            <p class="stat-label">Tài liệu đã xử lý</p>
+                            <h2 id="documentCount">0</h2>
+                            <span id="chunkTotalNote">0 đoạn văn bản</span>
+                        </div>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">🤖</div>
+                        <div>
+                            <p class="stat-label">Lượt tra cứu AI</p>
+                            <h2 id="chatCount">0</h2>
+                            <span>Chuẩn hóa 5 khối</span>
+                        </div>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">📝</div>
+                        <div>
+                            <p class="stat-label">Điểm Quiz trung bình</p>
+                            <h2 id="averageScore">0.0</h2>
+                            <span id="quizCountNote">0 bài hoàn thành</span>
+                        </div>
+                    </article>
+
+                    <article class="stat-card">
+                        <div class="stat-icon">🔥</div>
+                        <div>
+                            <p class="stat-label">Chuỗi &amp; EduCoins</p>
+                            <h2 id="streakStatValue">0 ngày</h2>
+                            <span id="coinStatNote">0 EduCoins</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PHÂN TÍCH NĂNG LỰC CHỦ ĐỀ & LỊCH SM-2 -->
+                <div class="statistics-content">
+
+                    <section class="stat-panel">
+                        <div class="card-header">
+                            <div>
+                                <h2>Mức độ nắm vững &amp; Lịch ôn SM-2</h2>
+                                <p>Tự động cập nhật từ Micro-Check và kết quả Quiz</p>
+                            </div>
+                            <a href="quiz.html" class="btn btn-primary btn-sm">+ Luyện tập</a>
+                        </div>
+
+                        <div class="mastery-list" id="masteryList"></div>
+                    </section>
+
+                    <section class="stat-panel">
+                        <div class="card-header">
+                            <div>
+                                <h2>Tiến độ mục tiêu</h2>
+                                <p>Chỉ số dựa trên dữ liệu hoạt động thật</p>
+                            </div>
+                        </div>
+
+                        <div class="progress-list">
+                            <div class="progress-item">
+                                <div class="progress-info">
+                                    <span>Kho tài liệu (mục tiêu 5 tệp)</span>
+                                    <strong id="documentProgressText">0%</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-value" id="documentProgress"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress-item">
+                                <div class="progress-info">
+                                    <span>Bài kiểm tra Quiz (mục tiêu 5 bài)</span>
+                                    <strong id="quizProgressText">0%</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-value" id="quizProgress"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress-item">
+                                <div class="progress-info">
+                                    <span>Chuỗi mở khóa ưu đãi VIP (7 ngày)</span>
+                                    <strong id="streakProgressText">0%</strong>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-value" id="streakProgress"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="recommendations-box">
+                            <h3>Đề xuất ôn tập</h3>
+                            <div class="recommendations-list" id="recommendationsList"></div>
+                        </div>
+                    </section>
+
+                </div>
+
+                <!-- LỊCH SỬ HOẠT ĐỘNG GẦN ĐÂY -->
+                <section class="stat-panel activity-panel">
+                    <div class="card-header">
+                        <div>
+                            <h2>Hoạt động gần đây</h2>
+                            <p>Lịch sử tải tài liệu, làm Quiz và đổi ưu đãi</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-list" id="activityList"></div>
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/statistics.js"></script>
+
+</body>
+
+</html>

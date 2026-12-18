@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quản lý và xử lý tài liệu học tập - AI Learning Assistant.">
+    <title>Tài liệu | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/documents.css?v=2">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link active">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-badge">📚 KHO TÀI LIỆU</span>
+                <h1>Tài liệu của tôi</h1>
+                <p>Tải PDF, DOCX hoặc TXT để trích xuất văn bản, chia đoạn chuẩn và tra cứu có căn cứ.</p>
+            </div>
+        </section>
+
+        <section class="documents-section">
+            <div class="container">
+
+                <div class="documents-toolbar">
+                    <div class="search-box">
+                        <input
+                            type="search"
+                            id="documentSearch"
+                            placeholder="Tìm kiếm tài liệu..."
+                        >
+                    </div>
+
+                    <button type="button" class="btn btn-primary" id="uploadButton">
+                        + Tải tài liệu
+                    </button>
+                </div>
+
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📄</div>
+                    <h2>Tải tài liệu lên</h2>
+                    <p>Kéo thả tệp vào đây hoặc chọn từ máy tính</p>
+                    <p class="upload-note">PDF, DOCX, TXT • Tối đa 10 MB</p>
+
+                    <input
+                        type="file"
+                        id="documentFile"
+                        accept=".pdf,.docx,.txt"
+                        hidden
+                    >
+
+                    <label for="documentFile" class="btn btn-outline">
+                        Chọn tài liệu
+                    </label>
+
+                    <div class="upload-progress" id="uploadProgress" hidden>
+                        <div class="upload-progress-bar">
+                            <div class="upload-progress-fill" id="uploadProgressFill"></div>
+                        </div>
+                        <span id="uploadProgressText">Đang xử lý...</span>
+                    </div>
+                </div>
+
+                <div class="documents-header">
+                    <div>
+                        <h2>Danh sách tài liệu</h2>
+                    </div>
+                    <span class="document-count">0 tài liệu</span>
+                </div>
+
+                <div class="documents-list" id="documentsList"></div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="chunk-modal" id="chunkModal" hidden>
+        <div class="chunk-modal-backdrop" id="chunkModalBackdrop"></div>
+        <div class="chunk-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="chunkModalTitle">
+            <div class="chunk-modal-header">
+                <div>
+                    <h3 id="chunkModalTitle">Chi tiết các đoạn văn bản</h3>
+                    <p id="chunkModalMeta"></p>
+                </div>
+                <button type="button" class="chunk-modal-close" id="chunkModalClose" aria-label="Đóng">✕</button>
+            </div>
+            <div class="chunk-modal-body" id="chunkModalBody"></div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js?v=2"></script>
+    <script src="js/documents.js?v=2"></script>
+
+</body>
+
+</html>

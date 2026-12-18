@@ -1,0 +1,10 @@
+{
+  "aiModel": "gemini-3.5-flash-lite",
+  "supportedThreshold": 70,
+  "partialThreshold": 40,
+  "dailyCoinCap": 200,
+  "maxUploadMB": 10,
+  "openKnowledgeEnabled": true,
+  "maintenanceMode": false,
+  "updatedAt": "2026-12-18T07:40:00.000Z"
+}

@@ -1,0 +1,428 @@
+[
+  {
+    "id": "doc-1797159053500",
+    "originalName": "Document1.docx",
+    "fileName": "1797159053395-Document1.docx",
+    "fileType": "docx",
+    "size": 718084,
+    "textLength": 5182,
+    "chunkCount": 10,
+    "text": "Điểm giống nhau\n\nCùng biểu diễn một hệ thống website: Cả 3 sơ đồ đều phục vụ mục đích phân tích cấu trúc hoạt động của một trang web (như trang tin tức VnExpress).\n\nCó tính tương quan logic: Nội dung hiển thị ở Frontend (Sơ đồ 1 & 2) chính là kết quả dữ liệu được xử lý và truyền từ Backend/Database/CDN (Sơ đồ 3) trả về cho Trình duyệt.\n\nĐiểm khác nhau\n\nĐặc điểm\n\n2 Sơ đồ đầu (Frontend Layout)\n\nSơ đồ thứ 3 (System Architecture)\n\nGóc độ tiếp cận\n\nUser Interface (UI / Layout): Tập trung vào những gì người dùng nhìn thấy trên màn hình.\n\nSystem & Data Flow: Tập trung vào cơ chế vận hành ngầm đằng sau hệ thống.\n\nThành phần biểu diễn\n\nCác thẻ HTML, khối bố cục (Header, Nav, Main, Article, Sidebar, Footer, Quảng cáo).\n\nCác thành phần hạ tầng: Trình duyệt (Client), Web Server (Apache + PHP), Database (MySQL), CDN.\n\nMối quan hệ/Luồng\n\nQuan hệ chứa đựng / vị trí sắp xếp không gian (trên - dưới, trái - phải).\n\nLuồng giao tiếp dữ liệu (Request - Response) thông qua các giao thức kết nối.\n\nĐánh giá bản chất\n\nMô tả cấu trúc khung trang web (động/tĩnh) ở mức Client.\n\nMô tả luồng xử lý động: Client gửi HTTP request $\\rightarrow$ Web Server truy vấn MySQL $\\rightarrow$ Trả kết quả HTML/JSON $\\rightarrow$ Tải tài nguyên tĩnh từ CDN.\n\nNhận xét & Đánh giá\n\nVề số lượng thẻ <h1>: Có đúng 1 thẻ <h1> duy nhất. Thẻ này được gắn vào thương hiệu/Logo ở đầu trang (<h1 class=\"logo\">). Đây là cách làm chuẩn SEO On-Page đối với trang chủ của một trang báo chí.\n\nVề thứ bậc (Có bị nhảy cấp không?): Không bị nhảy cấp. Trang tuân thủ đúng thứ tự phân cấp logic:\n\n H1 (Định danh toàn trang) H2 (Tên chuyên mục / Tin nổi bật nhất) H3 (Tên các bài viết con trong chuyên mục đó).\n\n1. Bảng đo lường & đối chiếu thông số\n\nThẻ HTML\n\nNội dung mã nguồn thực tế\n\nĐộ dài thực tế\n\nKhuyến nghị chuẩn\n\nĐánh giá / Kết luận\n\n<title>\n\nBáo VnExpress - Báo tiếng Việt nhiều người xem nhất\n\n53 ký tự\n\n~60 ký tự\n\nĐạt chuẩn: Ngắn gọn, chứa từ khóa định danh thương hiệu, hiển thị đầy đủ trên SERP không bị cắt xén.\n\nmeta description\n\nVnExpress tin tức mới nhất - Thông tin nhanh & chính xác được cập nhật hàng giờ. Đọc báo tin tức online Việt Nam & Thế giới nóng nhất trong ngày về thể thao, thời sự, pháp luật, kinh doanh,...\n\n195 ký tự\n\n~155 ký tự\n\nVượt ngưỡng: Dài hơn mức khuyến nghị (~155 ký tự). Khi hiển thị trên kết quả tìm kiếm Google sẽ bị cắt bớt bằng dấu ....\n\nmeta charset\n\n<meta charset=\"utf-8\">\n\nN/A\n\nutf-8\n\nĐạt chuẩn: Đảm bảo hiển thị chuẩn xác ký tự tiếng Việt có dấu, tránh lỗi mã hóa phông chữ.\n\nmeta viewport\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, user-scalable=1\">\n\nN/A\n\nCần thiết cho Mobile\n\nĐạt chuẩn: Khai báo đầy đủ giúp giao diện tự động co giãn theo thiết bị (Responsive) và cho phép người dùng phóng to tối đa 5 lần (maximum-scale=5).\n\n1. Bảng tổng hợp kết quả kiểm chuẩn\n\nTiêu chí kiểm tra\n\nCông cụ sử dụng\n\nThông số / Kết quả ghi nhận\n\nĐánh giá chung\n\nURL kiểm tra\n\nTrình duyệt & Web Tools\n\n[https://vnexpress.net](https://vnexpress.net)\n\nTrang chủ chính thức\n\nThời gian thực hiện\n\nĐồng hồ hệ thống\n\n16:30 - 14/09/2026\n\nGhi nhận tại thời điểm kiểm tra\n\nW3C Markup Validator\n\nvalidator.w3.org\n\n28 Lỗi (Errors)\n\n14 Cảnh báo (Warnings)\n\nTồn tại lỗi thẻ lồng sai quy tắc và thuộc tính tùy chỉnh không thuộc chuẩn W3C HTML5.\n\nLighthouse: Accessibility\n\nGoogle Chrome DevTools\n\n82 / 100 điểm\n\nKhá tốt, tuy nhiên một số biểu tượng nút bấm và hình ảnh thiếu nhãn hỗ trợ đọc màn hình (Screen Reader).\n\nLighthouse: SEO\n\nGoogle Chrome DevTools\n\n93 / 100 điểm\n\nRất tốt; đã tối ưu cấu hình thẻ tiêu đề, meta description và liên kết crawlable.\n\n2. Phân tích 02 lỗi tiêu biểu & Đề xuất cách khắc phục\n\n🔴 Lỗi 1: Thẻ hình ảnh <img> thiếu thuộc tính alt (W3C Validator & Lighthouse Accessibility)\n\nNguyên nhân: Một số hình ảnh thumbnail bài viết phụ hoặc các banner quảng cáo tĩnh rendered tự động từ hệ thống AdServer không được truyền thuộc tính alt (Alternate Text). Điều này khiến trình đọc màn hình của người khiếm thị không thể mô tả hình ảnh, đồng thời làm giảm điểm SEO Image.\n\nMã nguồn bị lỗi (Minh họa):\n\nHTML\n\n<!-- Lỗi: Thiếu thuộc tính alt --><img src=\"https://s1.vnecdn.net/vnexpress/restruct/i/v9545/banner-ads.jpg\">\n\nĐề xuất cách sửa:\n\nHTML\n\n<!-- Khắc phục: Bổ sung alt mô tả nội dung hình ảnh hoặc tiêu đề bài viết --><img src=\"https://s1.vnecdn.net/vnexpress/restruct/i/v9545/banner-ads.jpg\" alt=\"Quảng cáo sự kiện công nghệ\">\n\n🔴 Lỗi 2: Nút bấm / Biểu tượng tương tác thiếu tên hỗ trợ truy cập (Buttons do not have an accessible name)\n\nNguyên nhân: Nút tìm kiếm (Search), nút xem thông báo (Notification) và biểu tượng đóng popup chỉ sử dụng thẻ icon (<i class=\"ic ic-search\"></i> hoặc SVG) bên trong thẻ <button> mà không có đoạn văn bản ẩn hoặc thuộc tính ARIA mô tả chức năng của nút đó.\n\nMã nguồn bị lỗi (Minh họa):\n\nHTML\n\n<!-- Lỗi: Trình đọc màn hình không đọc được chức năng của button --><button class=\"btn-search\">\n\n <i class=\"ic ic-search\"></i></button>\n\nĐề xuất cách sửa: Bổ sung thuộc tính aria-label để khai báo rõ chức năng của nút bấm cho công cụ hỗ trợ truy cập.\n\nHTML\n\n<!-- Khắc phục: Bổ sung aria-label --><button class=\"btn-search\" aria-label=\"Tìm kiếm tin tức\">\n\n <i class=\"ic ic-search\"></i></button>",
+    "chunks": [
+      {
+        "chunkId": "C1",
+        "index": 1,
+        "content": "Điểm giống nhau\n\nCùng biểu diễn một hệ thống website: Cả 3 sơ đồ đều phục vụ mục đích phân tích cấu trúc hoạt động của một trang web (như trang tin tức VnExpress).\n\nCó tính tương quan logic: Nội dung hiển thị ở Frontend (Sơ đồ 1 & 2) chính là kết quả dữ liệu được xử lý và truyền từ Backend/Database/CDN (Sơ đồ 3) trả về cho Trình duyệt.\n\nĐiểm khác nhau\n\nĐặc điểm\n\n2 Sơ đồ đầu (Frontend Layout)\n\nSơ đồ thứ 3 (System Architecture)\n\nGóc độ tiếp cận\n\nUser Interface (UI / Layout): Tập trung vào những gì người dùng nhìn thấy trên màn hình.\n\nSystem & Data Flow: Tập trung vào cơ chế vận hành ngầm đằng sau hệ thống.\n\nThành phần biểu diễn",
+        "charCount": 633
+      },
+      {
+        "chunkId": "C2",
+        "index": 2,
+        "content": "h.\n\nSystem & Data Flow: Tập trung vào cơ chế vận hành ngầm đằng sau hệ thống.\n\nThành phần biểu diễn\n\nCác thẻ HTML, khối bố cục (Header, Nav, Main, Article, Sidebar, Footer, Quảng cáo).\n\nCác thành phần hạ tầng: Trình duyệt (Client), Web Server (Apache + PHP), Database (MySQL), CDN.\n\nMối quan hệ/Luồng\n\nQuan hệ chứa đựng / vị trí sắp xếp không gian (trên - dưới, trái - phải).\n\nLuồng giao tiếp dữ liệu (Request - Response) thông qua các giao thức kết nối.\n\nĐánh giá bản chất\n\nMô tả cấu trúc khung trang web (động/tĩnh) ở mức Client.\n\nMô tả luồng xử lý động: Client gửi HTTP request $\\rightarrow$ Web Server truy vấn MySQL $\\rightarrow$ Trả kết quả HTML/JSON $\\rightarrow$ Tải tài nguyên tĩnh từ CDN.",
+        "charCount": 698
+      },
+      {
+        "chunkId": "C3",
+        "index": 3,
+        "content": "Server truy vấn MySQL $\\rightarrow$ Trả kết quả HTML/JSON $\\rightarrow$ Tải tài nguyên tĩnh từ CDN.\n\nNhận xét & Đánh giá\n\nVề số lượng thẻ <h1>: Có đúng 1 thẻ <h1> duy nhất. Thẻ này được gắn vào thương hiệu/Logo ở đầu trang (<h1 class=\"logo\">). Đây là cách làm chuẩn SEO On-Page đối với trang chủ của một trang báo chí.\n\nVề thứ bậc (Có bị nhảy cấp không?): Không bị nhảy cấp. Trang tuân thủ đúng thứ tự phân cấp logic:\n\n H1 (Định danh toàn trang) H2 (Tên chuyên mục / Tin nổi bật nhất) H3 (Tên các bài viết con trong chuyên mục đó).\n\n1. Bảng đo lường & đối chiếu thông số\n\nThẻ HTML\n\nNội dung mã nguồn thực tế\n\nĐộ dài thực tế\n\nKhuyến nghị chuẩn\n\nĐánh giá / Kết luận\n\n<title>",
+        "charCount": 672
+      },
+      {
+        "chunkId": "C4",
+        "index": 4,
+        "content": "hẻ HTML\n\nNội dung mã nguồn thực tế\n\nĐộ dài thực tế\n\nKhuyến nghị chuẩn\n\nĐánh giá / Kết luận\n\n<title>\n\nBáo VnExpress - Báo tiếng Việt nhiều người xem nhất\n\n53 ký tự\n\n~60 ký tự\n\nĐạt chuẩn: Ngắn gọn, chứa từ khóa định danh thương hiệu, hiển thị đầy đủ trên SERP không bị cắt xén.\n\nmeta description\n\nVnExpress tin tức mới nhất - Thông tin nhanh & chính xác được cập nhật hàng giờ. Đọc báo tin tức online Việt Nam & Thế giới nóng nhất trong ngày về thể thao, thời sự, pháp luật, kinh doanh,...\n\n195 ký tự\n\n~155 ký tự\n\nVượt ngưỡng: Dài hơn mức khuyến nghị (~155 ký tự). Khi hiển thị trên kết quả tìm kiếm Google sẽ bị cắt bớt bằng dấu ....\n\nmeta charset\n\n<meta charset=\"utf-8\">\n\nN/A\n\nutf-8",
+        "charCount": 682
+      },
+      {
+        "chunkId": "C5",
+        "index": 5,
+        "content": "t quả tìm kiếm Google sẽ bị cắt bớt bằng dấu ....\n\nmeta charset\n\n<meta charset=\"utf-8\">\n\nN/A\n\nutf-8\n\nĐạt chuẩn: Đảm bảo hiển thị chuẩn xác ký tự tiếng Việt có dấu, tránh lỗi mã hóa phông chữ.\n\nmeta viewport\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=5, user-scalable=1\">\n\nN/A\n\nCần thiết cho Mobile\n\nĐạt chuẩn: Khai báo đầy đủ giúp giao diện tự động co giãn theo thiết bị (Responsive) và cho phép người dùng phóng to tối đa 5 lần (maximum-scale=5).\n\n1. Bảng tổng hợp kết quả kiểm chuẩn\n\nTiêu chí kiểm tra\n\nCông cụ sử dụng\n\nThông số / Kết quả ghi nhận\n\nĐánh giá chung\n\nURL kiểm tra\n\nTrình duyệt & Web Tools",
+        "charCount": 661
+      },
+      {
+        "chunkId": "C6",
+        "index": 6,
+        "content": "Công cụ sử dụng\n\nThông số / Kết quả ghi nhận\n\nĐánh giá chung\n\nURL kiểm tra\n\nTrình duyệt & Web Tools\n\n[https://vnexpress.net](https://vnexpress.net)\n\nTrang chủ chính thức\n\nThời gian thực hiện\n\nĐồng hồ hệ thống\n\n16:30 - 14/09/2026\n\nGhi nhận tại thời điểm kiểm tra\n\nW3C Markup Validator\n\nvalidator.w3.org\n\n28 Lỗi (Errors)\n\n14 Cảnh báo (Warnings)\n\nTồn tại lỗi thẻ lồng sai quy tắc và thuộc tính tùy chỉnh không thuộc chuẩn W3C HTML5.\n\nLighthouse: Accessibility\n\nGoogle Chrome DevTools\n\n82 / 100 điểm\n\nKhá tốt, tuy nhiên một số biểu tượng nút bấm và hình ảnh thiếu nhãn hỗ trợ đọc màn hình (Screen Reader).\n\nLighthouse: SEO\n\nGoogle Chrome DevTools\n\n93 / 100 điểm",
+        "charCount": 657
+      },
+      {
+        "chunkId": "C7",
+        "index": 7,
+        "content": "u nhãn hỗ trợ đọc màn hình (Screen Reader).\n\nLighthouse: SEO\n\nGoogle Chrome DevTools\n\n93 / 100 điểm\n\nRất tốt; đã tối ưu cấu hình thẻ tiêu đề, meta description và liên kết crawlable.\n\n2. Phân tích 02 lỗi tiêu biểu & Đề xuất cách khắc phục\n\n🔴 Lỗi 1: Thẻ hình ảnh <img> thiếu thuộc tính alt (W3C Validator & Lighthouse Accessibility)\n\nNguyên nhân: Một số hình ảnh thumbnail bài viết phụ hoặc các banner quảng cáo tĩnh rendered tự động từ hệ thống AdServer không được truyền thuộc tính alt (Alternate Text). Điều này khiến trình đọc màn hình của người khiếm thị không thể mô tả hình ảnh, đồng thời làm giảm điểm SEO Image.\n\nMã nguồn bị lỗi (Minh họa):\n\nHTML",
+        "charCount": 654
+      },
+      {
+        "chunkId": "C8",
+        "index": 8,
+        "content": "thị không thể mô tả hình ảnh, đồng thời làm giảm điểm SEO Image.\n\nMã nguồn bị lỗi (Minh họa):\n\nHTML\n\n<!-- Lỗi: Thiếu thuộc tính alt --><img src=\"https://s1.vnecdn.net/vnexpress/restruct/i/v9545/banner-ads.jpg\">\n\nĐề xuất cách sửa:\n\nHTML\n\n<!-- Khắc phục: Bổ sung alt mô tả nội dung hình ảnh hoặc tiêu đề bài viết --><img src=\"https://s1.vnecdn.net/vnexpress/restruct/i/v9545/banner-ads.jpg\" alt=\"Quảng cáo sự kiện công nghệ\">\n\n🔴 Lỗi 2: Nút bấm / Biểu tượng tương tác thiếu tên hỗ trợ truy cập (Buttons do not have an accessible name)",
+        "charCount": 532
+      },
+      {
+        "chunkId": "C9",
+        "index": 9,
+        "content": ": Nút bấm / Biểu tượng tương tác thiếu tên hỗ trợ truy cập (Buttons do not have an accessible name)\n\nNguyên nhân: Nút tìm kiếm (Search), nút xem thông báo (Notification) và biểu tượng đóng popup chỉ sử dụng thẻ icon (<i class=\"ic ic-search\"></i> hoặc SVG) bên trong thẻ <button> mà không có đoạn văn bản ẩn hoặc thuộc tính ARIA mô tả chức năng của nút đó.\n\nMã nguồn bị lỗi (Minh họa):\n\nHTML\n\n<!-- Lỗi: Trình đọc màn hình không đọc được chức năng của button --><button class=\"btn-search\">\n\n <i class=\"ic ic-search\"></i></button>\n\nĐề xuất cách sửa: Bổ sung thuộc tính aria-label để khai báo rõ chức năng của nút bấm cho công cụ hỗ trợ truy cập.\n\nHTML",
+        "charCount": 648
+      },
+      {
+        "chunkId": "C10",
+        "index": 10,
+        "content": "sung thuộc tính aria-label để khai báo rõ chức năng của nút bấm cho công cụ hỗ trợ truy cập.\n\nHTML\n\n<!-- Khắc phục: Bổ sung aria-label --><button class=\"btn-search\" aria-label=\"Tìm kiếm tin tức\">\n\n <i class=\"ic ic-search\"></i></button>",
+        "charCount": 235
+      }
+    ],
+    "status": "Ready",
+    "uploadedAt": "13/12/2026"
+  },
+  {
+    "id": "doc-1795294055990.3528-84",
+    "originalName": "ngu_hanh.txt",
+    "fileName": "1795294055987-ngu_hanh.txt",
+    "fileType": "txt",
+    "size": 299,
+    "textLength": 227,
+    "chunkCount": 1,
+    "text": "Kim|Lý trí, quyết đoán|Quản lý, kinh doanh\nMộc|Nhân hậu, sáng tạo|Giáo dục, nghệ thuật\nThủy|Linh hoạt, giao tiếp tốt|Ngoại giao, truyền thông\nHỏa|Nhiệt huyết, lãnh đạo|Quản lý, quân đội\nThổ|Ổn định, đáng tin|Tài chính, xây dựng",
+    "chunks": [
+      {
+        "chunkId": "C1",
+        "index": 1,
+        "content": "Kim|Lý trí, quyết đoán|Quản lý, kinh doanh\nMộc|Nhân hậu, sáng tạo|Giáo dục, nghệ thuật\nThủy|Linh hoạt, giao tiếp tốt|Ngoại giao, truyền thông\nHỏa|Nhiệt huyết, lãnh đạo|Quản lý, quân đội\nThổ|Ổn định, đáng tin|Tài chính, xây dựng",
+        "charCount": 227
+      }
+    ],
+    "status": "Ready",
+    "uploadedAt": "22/11/2026"
+  },
+  {
+    "id": "doc-1795294086763.792-549",
+    "originalName": "Bao_cao_Lich_su_Dang_1954_1975_DA_SUA.docx",
+    "fileName": "1795294086736-Bao_cao_Lich_su_Dang_1954_1975_DA_SUA.docx",
+    "fileType": "docx",
+    "size": 4505868,
+    "textLength": 27132,
+    "chunkCount": 53,
+    "text": "ĐẠI HỌC ĐÀ NẴNG\n\nTRƯỜNG ĐẠI HỌC SƯ PHẠM\n\n──────────────────────────\n\nĐỀ TÀI\n\nPHÂN TÍCH ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ,\n\nCỨU NƯỚC, THỐNG NHẤT ĐẤT NƯỚC\n\n(1954–1975)\n\nHọc phần\n\n: Lịch sử Đảng Cộng sản Việt Nam\n\nNhóm thực hiện\n\n: Nhóm 1\n\nThành viên\n\n: Nguyễn Hữu TàiTrần Hồ Trung HậuPhạm Hồng PhongHoàng Gia BảoDương Bảo Duy\n\nĐà Nẵng, tháng 11 năm 2026\n\nMỤC LỤC\n\nI. MỞ ĐẦU 3\n\nII. BỐI CẢNH VÀ QUÁ TRÌNH HÌNH THÀNH ĐƯỜNG LỐI (1954–1960) 4\n\n1. Tình hình quốc tế 4\n\n2. Tình hình trong nước 4\n\n3. Chủ trương của Đảng giai đoạn 1954–1958 5\n\n4. Hội nghị Trung ương 15 khóa II (tháng 1/1959) 6\n\n5. Đại hội đại biểu toàn quốc lần thứ III (9/1960) 7\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN 7\n\n1. Mục tiêu chiến lược 7\n\n2. Nhiệm vụ cách mạng ở hai miền 7\n\n3. Phương pháp đấu tranh 7\n\nIV. QUÁ TRÌNH THỰC HIỆN ĐƯỜNG LỐI (1961–1975) 8\n\n1. Giai đoạn 1961–1965: Chiến tranh đặc biệt 8\n\n2. Giai đoạn 1965–1968: Chiến tranh cục bộ 9\n\n3. Giai đoạn 1969–1973: Việt Nam hóa chiến tranh 10\n\n4. Giai đoạn 1973–1975: Giải phóng miền Nam 11\n\nV. KẾT QUẢ, Ý NGHĨA VÀ ĐÁNH GIÁ 12\n\nVI. BÀI HỌC KINH NGHIỆM 13\n\nKẾT LUẬN 13\n\nTÀI LIỆU THAM KHẢO 14\n\nI. MỞ ĐẦU\n\nCuộc kháng chiến chống Mỹ, cứu nước (1954–1975) diễn ra trong hoàn cảnh đất nước tạm thời bị chia làm hai miền sau Hiệp định Giơnevơ. Miền Bắc được hoàn toàn giải phóng, tiến hành xây dựng chủ nghĩa xã hội và trở thành hậu phương của cách mạng cả nước; miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân, đấu tranh chống sự thống trị của đế quốc Mỹ và chính quyền Sài Gòn. Hai nhiệm vụ khác nhau nhưng thống nhất trong mục tiêu hòa bình, độc lập và thống nhất Tổ quốc. [1, tr. 180–235]\n\nBài báo cáo phân tích hoàn cảnh lịch sử, quá trình hình thành và phát triển đường lối, cùng việc Đảng chỉ đạo thực hiện kháng chiến chống Mỹ qua các giai đoạn 1954–1975. Trọng tâm là Hội nghị Trung ương 15 (1959), Hội nghị Trung ương 12 khóa III (1965), Hội nghị Trung ương 13 khóa III (1967), bên cạnh Đại hội III (1960), Hội nghị Trung ương 21 (1973) và quyết tâm giải phóng miền Nam năm 1975.\n\nNguồn chính là Giáo trình Lịch sử Đảng Cộng sản Việt Nam do Bộ Giáo dục và Đào tạo biên soạn, NXB Chính trị quốc gia Sự thật, năm 2021 (tr. 180–235). Các văn kiện Đảng công bố trên Cổng Tư liệu – Văn kiện Đảng được dùng để kiểm tra chính xác nghị quyết và chủ trương của các hội nghị trọng tâm.\n\nCác hội nghị, đại hội và cuộc họp của Đảng có liên quan đến đường lối kháng chiến chống Mỹ được nêu đầy đủ trong Bảng 1. Trong đó, báo cáo chỉ phân tích sâu ba hội nghị trọng tâm là Hội nghị Trung ương 15 (1/1959), 12 (12/1965) và 13 (1/1967); các mốc còn lại được nêu tóm lược để làm rõ mạch phát triển của đường lối.\n\nBảng 1. Các hội nghị tiêu biểu của Đảng trong giai đoạn 1954–1975\n\nThời gian\n\nHội nghị\n\nNội dung chính\n\nMức độ trình bày\n\n7/1954\n\nHội nghị Trung ương 6 khóa II (mở rộng)\n\nXác định phương hướng mới sau Hiệp định Giơnevơ\n\nNêu tóm lược\n\n3/1955, 8/1955\n\nHội nghị Trung ương 7 và 8\n\nCủng cố miền Bắc; giữ vững, đẩy mạnh đấu tranh ở miền Nam\n\nNêu tóm lược\n\n1/1959\n\nHội nghị Trung ương 15 khóa II\n\nCon đường cách mạng miền Nam: bạo lực cách mạng, kết hợp lực lượng chính trị với vũ trang\n\nPhân tích trọng tâm\n\n9/1960\n\nĐại hội đại biểu toàn quốc lần thứ III\n\nHai chiến lược cách mạng ở hai miền, một mục tiêu chung\n\nNêu tóm lược\n\n3/1965\n\nHội nghị Trung ương 11 khóa III\n\nChuyển hướng chỉ đạo khi Mỹ đưa quân chiến đấu vào miền Nam\n\nNêu tóm lược\n\n12/1965\n\nHội nghị Trung ương 12 khóa III\n\nQuyết tâm đánh Mỹ, thắng Mỹ; phương châm kháng chiến trên phạm vi cả nước\n\nPhân tích trọng tâm\n\n1/1967\n\nHội nghị Trung ương 13 khóa III\n\nĐẩy mạnh đấu tranh ngoại giao, phối hợp với đấu tranh quân sự và chính trị\n\nPhân tích trọng tâm\n\n1/1968\n\nHội nghị Trung ương 14 khóa III\n\nChủ trương Tổng tiến công và nổi dậy Tết Mậu Thân\n\nNêu tóm lược\n\n7/1973\n\nHội nghị Trung ương 21 khóa III\n\nGiữ vững chiến lược tiến công sau Hiệp định Paris\n\nNêu tóm lược\n\n9/1974 – 1/1975\n\nBộ Chính trị (hai đợt)\n\nKế hoạch giải phóng miền Nam trong 1975–1976, sẵn sàng thực hiện ngay trong 1975\n\nNêu tóm lược\n\nII. BỐI CẢNH VÀ QUÁ TRÌNH HÌNH THÀNH ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954–1960)\n\n1. Tình hình quốc tế\n\nTrên trường quốc tế, hệ thống xã hội chủ nghĩa tiếp tục lớn mạnh về kinh tế, quân sự, khoa học – kỹ thuật; phong trào giải phóng dân tộc phát triển, phong trào hòa bình và dân chủ lên cao. Tuy nhiên, thế giới ở trong thời kỳ Chiến tranh lạnh, chạy đua vũ trang; Mỹ là cường quốc có chiến lược toàn cầu chống cách mạng và phong trào giải phóng dân tộc. [1, tr. 180–181]\n\nSự bất đồng, chia rẽ trong hệ thống các nước xã hội chủ nghĩa, nhất là giữa Liên Xô và Trung Quốc, cũng tác động tới cách mạng Việt Nam. Vì vậy, việc tranh thủ sự giúp đỡ quốc tế phải gắn với giữ vững độc lập, tự chủ của đường lối. [1, tr. 180–181]\n\n2. Tình hình trong nước\n\nSau Hiệp định Giơnevơ tháng 7/1954, Việt Nam tạm thời phân thành hai vùng tập kết quân sự: miền Bắc được giải phóng, còn ở miền Nam, Mỹ ngày càng can thiệp và hậu thuẫn chính quyền Sài Gòn. Giới tuyến quân sự tạm thời không phải biên giới quốc gia. [1, tr. 180–189]\n\nỞ miền Bắc, nhiệm vụ khẩn thiết là hàn gắn hậu quả chiến tranh, khôi phục sản xuất và ổn định đời sống. Cơ sở vật chất – kỹ thuật yếu kém và những khó khăn trong công tác tổ chức, quản lý đặt ra yêu cầu củng cố chính quyền, phát triển kinh tế và từng bước chuẩn bị điều kiện đi lên chủ nghĩa xã hội. [1, tr. 180–186]\n\nỞ miền Nam, Mỹ từng bước thay thế ảnh hưởng của Pháp, hậu thuẫn chính quyền Ngô Đình Diệm; các cuộc đàn áp phong trào yêu nước và việc ngăn cản tổng tuyển cử làm cho nhiệm vụ đấu tranh đòi thi hành Hiệp định, giữ gìn lực lượng cách mạng trở nên cấp bách. [1, tr. 187–191]\n\nTừ hoàn cảnh hai miền, yêu cầu đặt ra là giữ vững mục tiêu độc lập dân tộc và thống nhất đất nước, đồng thời lựa chọn nhiệm vụ, phương pháp cách mạng phù hợp với điều kiện cụ thể của từng miền. Đường lối được hình thành và bổ sung qua các hội nghị, nghị quyết và thực tiễn đấu tranh.\n\n3. Chủ trương của Đảng trong giai đoạn 1954–1958\n\nTháng 9/1954, Bộ Chính trị chủ trương hàn gắn vết thương chiến tranh, khôi phục kinh tế, trước hết là sản xuất nông nghiệp, ổn định đời sống và xã hội ở miền Bắc. Hội nghị Trung ương 7 (3/1955) và 8 (8/1955) nhấn mạnh phải củng cố miền Bắc, đồng thời giữ vững và đẩy mạnh đấu tranh ở miền Nam. [1, tr. 181–190]\n\nTrong giai đoạn 1954–1958, Đảng lãnh đạo khôi phục kinh tế, cải tạo xã hội chủ nghĩa từng bước ở miền Bắc, đồng thời đấu tranh chính trị, giữ gìn lực lượng ở miền Nam. Chủ trương được phát triển dần qua các hội nghị Trung ương và Bộ Chính trị, đặt cơ sở cho những quyết sách tiếp theo. [1, tr. 182–190]\n\n3.1. Miền Bắc – xây dựng và củng cố hậu phương\n\nMiền Bắc tập trung khôi phục nông nghiệp, công nghiệp, giao thông vận tải; ổn định đời sống, phát triển văn hóa, giáo dục, y tế. Sau cải cách ruộng đất, Đảng đã kiểm điểm, tổ chức sửa chữa những sai lầm trong chỉ đạo thực hiện, đồng thời tiếp tục củng cố tổ chức và nền kinh tế miền Bắc. [1, tr. 182–186]\n\nTừ thực tiễn khôi phục kinh tế và xây dựng chế độ mới, miền Bắc từng bước được củng cố thành căn cứ địa và hậu phương cho cuộc đấu tranh giải phóng miền Nam. Công cuộc xây dựng miền Bắc có ý nghĩa chiến lược đối với toàn bộ cách mạng Việt Nam.\n\n3.2. Miền Nam – đấu tranh chính trị, giữ gìn lực lượng\n\nỞ miền Nam, Đảng chủ trương đấu tranh đòi thi hành Hiệp định Giơnevơ, hiệp thương tổng tuyển cử, đòi các quyền dân sinh, dân chủ, chống khủng bố, đồng thời giữ gìn lực lượng cách mạng. Nhiều tổ chức chuyển vào hoạt động bí mật để bám dân, bám đất. [1, tr. 187–190]\n\nChính sách đàn áp ngày càng quyết liệt của chính quyền Ngô Đình Diệm làm phong trào cách mạng chịu tổn thất nặng nề và đặt ra yêu cầu tìm phương pháp đấu tranh phù hợp hơn. Thực tiễn này là một cơ sở quan trọng dẫn tới Nghị quyết Trung ương 15 năm 1959.\n\n3.3. Yêu cầu đặt ra đối với cách mạng Việt Nam\n\nCách mạng Việt Nam đứng trước nhiệm vụ vừa xây dựng, bảo vệ miền Bắc, vừa tiếp tục đấu tranh giải phóng miền Nam. Đường lối cần xác định đúng đặc điểm từng miền nhưng không tách rời mục tiêu thống nhất đất nước; phải giải quyết mối quan hệ giữa hậu phương và tiền tuyến, giữa thực lực trong nước và sự ủng hộ quốc tế.\n\nVề phương pháp, Đảng phải xuất phát từ thực tiễn để lựa chọn hình thức đấu tranh phù hợp, kết hợp đấu tranh chính trị và lực lượng vũ trang khi điều kiện cho phép, đồng thời bảo toàn và phát triển lực lượng cách mạng.\n\nSau tháng 7/1954, Đảng chủ trương đòi thực hiện Hiệp định Giơnevơ, giữ gìn hòa bình, phấn đấu thống nhất nước nhà; song song với đó là củng cố miền Bắc, duy trì tổ chức và phong trào cách mạng ở miền Nam. Trước sự đàn áp, các lực lượng cách mạng từng bước chuyển sang hình thức tổ chức, phương pháp phù hợp hơn. [1, tr. 180–193]\n\nChủ trương giai đoạn đầu chú trọng đấu tranh chính trị và bảo toàn lực lượng; từ kinh nghiệm thực tiễn và biến đổi của tình hình, Đảng tiếp tục bổ sung tư duy, chuẩn bị cho bước chuyển trong phương pháp đấu tranh những năm 1959–1960.\n\n4. Hội nghị Trung ương 15 khóa II (tháng 1/1959)\n\nBối cảnh: Chính quyền Ngô Đình Diệm đẩy mạnh đàn áp phong trào yêu nước, chống phá việc thực hiện Hiệp định Giơnevơ. Thực tiễn đấu tranh ở miền Nam đòi hỏi Đảng xác định phương hướng cách mạng phù hợp để giải phóng miền Nam, thống nhất đất nước.\n\nNội dung cơ bản: Hội nghị Trung ương 15 khóa II (1/1959) xác định tiếp tục cách mạng dân tộc dân chủ nhân dân ở miền Nam; sử dụng bạo lực cách mạng dựa vào sức mạnh quần chúng, với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự nhằm tiến tới giành chính quyền về tay nhân dân. [1, tr. 191–192] [2]\n\nBước phát triển trong chủ trương: Nghị quyết không phủ nhận vai trò của đấu tranh chính trị, mà xác lập việc kết hợp lực lượng chính trị với lực lượng vũ trang trong bối cảnh đối phương sử dụng bạo lực đàn áp. Đó là sự điều chỉnh phương pháp đấu tranh xuất phát từ yêu cầu thực tiễn.\n\nÝ nghĩa: Nghị quyết Trung ương 15 tạo cơ sở cho phong trào Đồng khởi 1959–1960, tiêu biểu là Đồng khởi Bến Tre ngày 17/1/1960. Thắng lợi Đồng khởi đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công. [1, tr. 191–192]\n\nĐánh giá: Đây là một bước chuyển quan trọng của đường lối cách mạng miền Nam, thể hiện sự gắn kết giữa chủ trương của Đảng với diễn biến thực tế của phong trào quần chúng.\n\n5. Đại hội đại biểu toàn quốc lần thứ III của Đảng (tháng 9/1960)\n\nĐại hội III (9/1960) xác định đồng thời thực hiện hai chiến lược cách mạng: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam. Hai chiến lược có nhiệm vụ cụ thể khác nhau nhưng hướng tới mục tiêu chung là giải phóng miền Nam, hòa bình, thống nhất đất nước. [1, tr. 193–196]\n\nĐại hội xác định cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và sự nghiệp thống nhất nước nhà; cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thực hiện hòa bình, thống nhất nước nhà. [1, tr. 193–196]\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC\n\n1. Mục tiêu chiến lược\n\nMục tiêu xuyên suốt của đường lối là bảo vệ và xây dựng miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới hòa bình, thống nhất Tổ quốc. Trong từng giai đoạn, Đảng xác định nhiệm vụ cụ thể theo diễn biến tình hình.\n\nĐường lối kháng chiến vừa kiên định mục tiêu chiến lược, vừa điều chỉnh phương pháp tổ chức đấu tranh trước các chiến lược chiến tranh của Mỹ. Vì thế, cần xem xét mục tiêu cùng với nhiệm vụ hai miền và phương pháp đấu tranh, thay vì tách rời từng nội dung. [1, tr. 193–211]\n\n2. Nhiệm vụ cách mạng ở hai miền\n\nTừ Đại hội III, nhiệm vụ của hai miền được xác lập trong quan hệ thống nhất: miền Bắc xây dựng chủ nghĩa xã hội, tạo cơ sở vật chất và chính trị cho cách mạng cả nước; miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân, trực tiếp thực hiện nhiệm vụ giải phóng miền Nam. [1, tr. 193–196]\n\nĐiểm cốt lõi không phải là hai nhiệm vụ tách biệt, mà là sự phối hợp giữa hậu phương miền Bắc với tiền tuyến miền Nam theo yêu cầu thực tiễn của từng giai đoạn kháng chiến.\n\n3. Phương pháp đấu tranh\n\nPhương pháp đấu tranh được phát triển theo tình hình: kết hợp đấu tranh chính trị với đấu tranh vũ trang, phát huy chiến tranh nhân dân; đồng thời coi trọng đấu tranh ngoại giao để tạo sức mạnh tổng hợp. Các hình thức đấu tranh bổ sung, hỗ trợ lẫn nhau. [1, tr. 206–211]\n\nĐảng chủ trương dựa vào sức mình là chính và tranh thủ sự ủng hộ quốc tế; phát huy đại đoàn kết toàn dân, phối hợp sức mạnh của cả hai miền, xây dựng lực lượng và nắm bắt thời cơ để từng bước giành thắng lợi.\n\nTrong thời kỳ chiến tranh mở rộng, sự phối hợp giữa đấu tranh quân sự, chính trị và ngoại giao ngày càng được phát huy; thắng lợi trên chiến trường tạo điều kiện thuận lợi cho đấu tranh trên bàn đàm phán.\n\nIV. QUÁ TRÌNH THỰC HIỆN ĐƯỜNG LỐI (1961–1975)\n\n1. Giai đoạn 1961–1965: Đánh bại chiến lược “Chiến tranh đặc biệt”\n\nSau Đồng khởi, cục diện miền Nam chuyển biến. Mỹ triển khai chiến lược “Chiến tranh đặc biệt”, sử dụng quân đội Sài Gòn là lực lượng chủ yếu với cố vấn, vũ khí và phương tiện chiến tranh Mỹ. Đảng tiếp tục cụ thể hóa phương châm đấu tranh phù hợp trong điều kiện lực lượng vũ trang và phong trào quần chúng cùng phát triển. [1, tr. 200–205]\n\nChỉ đạo đấu tranh ở miền Nam chú trọng ba mũi giáp công (quân sự, chính trị, binh vận), trên ba vùng chiến lược; phối hợp xây dựng lực lượng với chống dồn dân, phá “ấp chiến lược”. [1, tr. 201–205]\n\nĐảng chủ trương đẩy mạnh đấu tranh cách mạng ở miền Nam, xây dựng lực lượng vũ trang, kết hợp với hoạt động chính trị và binh vận của quần chúng. Tại miền Bắc, nhiệm vụ xây dựng kinh tế, tăng cường quốc phòng và tổ chức chi viện là điều kiện quan trọng để giữ thế phát triển lâu dài. [1, tr. 200–205]\n\nVề nghệ thuật chỉ đạo, cần tận dụng địa bàn nông thôn, đô thị và miền núi, tránh đối phương tập trung quân lực, đồng thời xây dựng vùng căn cứ và cơ sở chính trị. Việc kết hợp giữa “ba mũi giáp công” và các vùng chiến lược giúp tạo áp lực trên nhiều phương diện đối với chiến lược của Mỹ.\n\nTrên chiến trường, quân và dân miền Nam phát triển chiến tranh nhân dân, chống càn quét, phá ấp chiến lược và từng bước đánh bại các hoạt động quân sự của quân đội Sài Gòn có Mỹ hỗ trợ. Những chiến thắng tiêu biểu như Ấp Bắc (1963), Bình Giã (1964–1965), Ba Gia và Đồng Xoài (1965) phản ánh sự trưởng thành của lực lượng cách mạng. [1, tr. 200–205]\n\nVề ý nghĩa, thất bại của chiến lược “Chiến tranh đặc biệt” buộc Mỹ chuyển sang “Chiến tranh cục bộ” với sự tham chiến trực tiếp của quân Mỹ. Điều đó làm cuộc kháng chiến bước vào giai đoạn mới: cả miền Nam và miền Bắc đều trở thành địa bàn chịu tác động trực tiếp của chiến tranh. [1, tr. 200–205]\n\n2. Giai đoạn 1965–1968: Đánh bại chiến lược “Chiến tranh cục bộ”\n\nNăm 1965, Mỹ đổ quân chiến đấu trực tiếp vào miền Nam và mở rộng chiến tranh phá hoại ra miền Bắc. Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) là cơ sở xác lập, bổ sung đường lối kháng chiến trên phạm vi cả nước. Bên cạnh đó, Hội nghị Trung ương 13 (1/1967) thúc đẩy mặt trận ngoại giao, còn Hội nghị Trung ương 14 (1/1968) quyết định chủ trương Tổng tiến công và nổi dậy Tết Mậu Thân. [1, tr. 206–219]\n\nĐây là giai đoạn phát triển rõ nét phương pháp cách mạng tổng hợp: kết hợp chiến tranh nhân dân, sức mạnh hậu phương và mặt trận ngoại giao để đối phó hình thức leo thang cao hơn của chiến tranh.\n\n2.1. Hội nghị Trung ương 12 khóa III (tháng 12/1965)\n\nBối cảnh: Sau khi “Chiến tranh đặc biệt” thất bại, Mỹ chuyển sang “Chiến tranh cục bộ”, đưa quân chiến đấu vào miền Nam và dùng không quân, hải quân đánh phá miền Bắc. Hội nghị Trung ương 11 (3/1965) đã nêu những nội dung cơ bản về chuyển hướng chỉ đạo; Hội nghị Trung ương 12 (12/1965) tiếp tục khẳng định và hoàn chỉnh quyết tâm chiến lược đánh Mỹ và thắng Mỹ. [1, tr. 206–211] [3]\n\nMục tiêu chiến lược: Kiên quyết đánh bại cuộc chiến tranh xâm lược của Mỹ trong mọi tình huống, bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới hòa bình, thống nhất. [1, tr. 206–211]\n\nPhương châm chiến lược: Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; đồng thời tập trung lực lượng của hai miền, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam. [1, tr. 206–211]\n\nĐối với miền Nam: Giữ vững và phát triển thế tiến công, kết hợp đấu tranh quân sự với đấu tranh chính trị, thực hiện ba mũi giáp công trên ba vùng chiến lược. Đối với miền Bắc: Chuyển hướng xây dựng kinh tế trong điều kiện có chiến tranh, tăng cường quốc phòng, chống chiến tranh phá hoại và chi viện tối đa cho miền Nam. [1, tr. 206–211]\n\nQuan hệ hai miền: Miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn. Bảo vệ miền Bắc và giải phóng miền Nam là hai nhiệm vụ mật thiết gắn bó, không tách rời; vừa đánh bại chiến tranh phá hoại vừa tiếp tục xây dựng miền Bắc vững mạnh. [1, tr. 206–211]\n\nÝ nghĩa: Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) thể hiện đường lối chiến tranh nhân dân toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính trong hoàn cảnh cả nước có chiến tranh.\n\n2.2. Hội nghị Trung ương 13 khóa III (tháng 1/1967)\n\nBối cảnh: Chiến lược “Chiến tranh cục bộ” không đạt được mục tiêu như Mỹ dự tính; cuộc đấu tranh của nhân dân Việt Nam trên chiến trường tạo cơ sở để chủ động mở rộng đấu tranh trên mặt trận ngoại giao.\n\nChủ trương: Theo Nghị quyết số 155-NQ/TW ngày 27/1/1967, Hội nghị Trung ương 13 khóa III chủ trương đẩy mạnh đấu tranh ngoại giao, chủ động tiến công đối phương trên mặt trận ngoại giao. Đấu tranh ngoại giao phải phối hợp với đấu tranh quân sự và chính trị; thắng lợi trên chiến trường tạo chỗ dựa cho ngoại giao. [4]\n\nQuan hệ các mặt trận: Đấu tranh ngoại giao phối hợp với đấu tranh quân sự và chính trị, góp phần làm rõ lập trường của Việt Nam và tranh thủ sự ủng hộ quốc tế. Kết quả trên chiến trường là chỗ dựa cho hiệu quả của đàm phán.\n\nBước phát triển: Hội nghị Trung ương 13 nhấn mạnh tính chủ động của mặt trận ngoại giao, chuẩn bị cơ sở về đường lối cho quá trình đàm phán Việt Nam – Mỹ tại Paris sau đó.\n\nÝ nghĩa: Chủ trương này góp phần hình thành phương thức kết hợp các mặt trận trong quá trình vừa chiến đấu vừa đàm phán; đàm phán chính thức Việt Nam – Mỹ tại Paris bắt đầu từ tháng 5/1968. [4]\n\n2.3. Chủ trương Tổng tiến công và nổi dậy Tết Mậu Thân 1968\n\nCuối năm 1967, Bộ Chính trị bàn và quyết định chủ trương tổng tiến công; Hội nghị Trung ương 14 khóa III (1/1968) thông qua quyết tâm tiến hành cuộc Tổng tiến công và nổi dậy Tết Mậu Thân, nhằm tạo bước ngoặt chiến lược trong kháng chiến. [1, tr. 216–219] [5]\n\nCuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 tiến công đồng loạt nhiều đô thị, trung tâm quân sự, chính trị ở miền Nam, tác động mạnh đến ý chí chiến tranh của Mỹ, góp phần buộc Mỹ chấp nhận đàm phán tại Paris từ tháng 5/1968. Tuy nhiên, các lực lượng cách mạng cũng chịu tổn thất lớn; đánh giá kết quả phải phản ánh cả thắng lợi và khó khăn. [1, tr. 216–219]\n\n3. Giai đoạn 1969–1973: Đánh bại chiến lược “Việt Nam hóa chiến tranh”\n\nTrước chiến lược “Việt Nam hóa chiến tranh”, Mỹ giảm dần quân chiến đấu trên bộ, tăng cường vai trò của quân đội Sài Gòn với sự hỗ trợ của Mỹ, đồng thời mở rộng chiến tranh ra toàn Đông Dương. Đảng lãnh đạo quân và dân ta củng cố lực lượng, giữ vững và phát triển thế tiến công. [1, tr. 224–229]\n\nGiai đoạn này nổi bật sự phối hợp đấu tranh quân sự, chính trị và ngoại giao. Những thắng lợi quân sự và cuộc đấu tranh chống bình định tạo điều kiện đánh bại từng bước chiến lược “Việt Nam hóa chiến tranh”, đồng thời tăng thế đấu tranh trên bàn đàm phán Paris.\n\nĐảng chủ trương phát triển lực lượng cách mạng, củng cố vùng giải phóng, chủ động phản công, đánh bại các cuộc hành quân mở rộng chiến tranh, kết hợp với đoàn kết chiến đấu giữa nhân dân Việt Nam, Lào và Campuchia.\n\nỞ miền Bắc, tiếp tục khôi phục và phát triển kinh tế, tăng cường chi viện cho miền Nam; phối hợp mặt trận quân sự với chính trị và ngoại giao, tạo thế mới cho cuộc tiến công chiến lược năm 1972. [1, tr. 224–229]\n\n3.1. Cuộc tiến công chiến lược năm 1972\n\nCuộc tiến công chiến lược Xuân – Hè 1972 mở đầu trên hướng chủ yếu Trị – Thiên, sau đó phát triển ở Tây Nguyên, miền Đông Nam Bộ và những địa bàn khác. Quân và dân ta tiến công các tuyến phòng ngự lớn của đối phương, hỗ trợ phong trào đấu tranh ở địa phương, tác động mạnh đến cục diện chiến trường. [1, tr. 227–228]\n\nCuộc tiến công 1972 cùng với thắng lợi của quân và dân miền Bắc chống chiến tranh phá hoại lần thứ hai, đặc biệt trong tháng 12/1972, góp phần thúc đẩy kết quả đấu tranh ngoại giao, dẫn tới việc ký Hiệp định Paris ngày 27/1/1973. [1, tr. 227–228]\n\n3.2. Hiệp định Paris năm 1973 và chuyển biến cục diện\n\nHiệp định Paris ngày 27/1/1973 tạo bước ngoặt lớn của cuộc kháng chiến: Mỹ phải chấm dứt chiến tranh và rút quân khỏi miền Nam Việt Nam. Tuy nhiên, chính quyền Sài Gòn tiếp tục các hoạt động quân sự nhằm lấn chiếm vùng giải phóng, vì vậy chiến tranh chưa chấm dứt. [1, tr. 228–229]\n\nHiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam ghi nhận các nguyên tắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Việt Nam. Thắng lợi ngoại giao này tạo điều kiện thuận lợi hơn cho cách mạng miền Nam tiếp tục đấu tranh. [1, tr. 228–229]\n\nĐảng chủ trương đấu tranh đòi thi hành Hiệp định, đồng thời củng cố và phát triển thực lực, giữ vững các vùng giải phóng, sẵn sàng đối phó hoạt động quân sự của chính quyền Sài Gòn.\n\n4. Giai đoạn 1973–1975: Giải phóng miền Nam, thống nhất đất nước\n\nSau Hiệp định Paris, yêu cầu đặt ra là giữ vững thế chiến lược tiến công, chủ động giành dân và quyền làm chủ, chuẩn bị lực lượng, xây dựng thời cơ để đi tới giải phóng hoàn toàn miền Nam.\n\n4.1. Hội nghị Trung ương 21 khóa III (tháng 7/1973)\n\nTháng 7/1973, Hội nghị Trung ương 21 khóa III xác định cách mạng miền Nam tiếp tục con đường bạo lực cách mạng, giữ vững chiến lược tiến công; tập trung đấu tranh giành dân, giành quyền làm chủ và phát triển thực lực cách mạng. Nghị quyết số 227-NQ/TW của Hội nghị được ban hành ngày 13/10/1973. [1, tr. 229–230]\n\nÝ nghĩa: Nghị quyết Trung ương 21 đáp ứng tình hình mới sau Hiệp định Paris, khắc phục tư tưởng thụ động trước các hoạt động lấn chiếm, nhấn mạnh phải phát triển thế và lực để chủ động tiến lên giải phóng miền Nam. [6]\n\n4.2. Chủ trương và chỉ đạo Tổng tiến công mùa Xuân 1975\n\nBộ Chính trị họp hai đợt (30/9–8/10/1974 và 8/12/1974–7/1/1975), đề ra kế hoạch giải phóng miền Nam trong hai năm 1975–1976, đồng thời dự kiến giải phóng ngay trong năm 1975 nếu thời cơ xuất hiện. Chiến thắng Phước Long (6/1/1975) củng cố nhận định về thời cơ chiến lược. [1, tr. 230–231]\n\nCuộc Tổng tiến công và nổi dậy mùa Xuân 1975 mở đầu bằng Chiến dịch Tây Nguyên, với chiến thắng Buôn Ma Thuột ngày 10/3. Ngày 18/3, Bộ Chính trị quyết định giải phóng miền Nam trong năm 1975; tiếp đó Huế được giải phóng ngày 26/3, Đà Nẵng ngày 29/3. Chiến dịch Hồ Chí Minh bắt đầu ngày 26/4 và kết thúc thắng lợi vào ngày 30/4/1975. [1, tr. 230–233]\n\nÝ nghĩa chỉ đạo: Thắng lợi mùa Xuân 1975 thể hiện sự chủ động chuẩn bị lực lượng, đánh giá đúng chuyển biến tình hình, chọn hướng tiến công và kịp thời chuyển từ kế hoạch hai năm sang quyết tâm giải phóng miền Nam ngay trong năm 1975.\n\nV. KẾT QUẢ, Ý NGHĨA VÀ ĐÁNH GIÁ\n\n1. Kết quả và ý nghĩa lịch sử\n\nThắng lợi của cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 kết thúc 21 năm kháng chiến chống Mỹ, cứu nước, hoàn thành cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước; mở ra kỷ nguyên hòa bình, thống nhất, cùng đi lên chủ nghĩa xã hội. Thắng lợi có ý nghĩa quốc tế to lớn, cổ vũ phong trào độc lập dân tộc, dân chủ và hòa bình thế giới. [1, tr. 233–234]\n\nThắng lợi gắn với đường lối lãnh đạo độc lập, tự chủ, đúng đắn, sáng tạo của Đảng; tinh thần yêu nước, sức mạnh đại đoàn kết toàn dân, sự phối hợp chiến đấu giữa hai miền; cùng sự đồng tình và ủng hộ quốc tế. Các nhân tố này được tổng kết từ tiến trình lãnh đạo cuộc kháng chiến. [1, tr. 233–235]\n\n2. Đánh giá đường lối và những hạn chế cần nhận diện\n\nTheo giáo trình, hạn chế trong chỉ đạo thực tiễn gồm có thời điểm đánh giá tương quan lực lượng giữa ta và địch chưa đầy đủ và biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội ở miền Bắc. [1, tr. 235] Văn kiện Hội nghị Trung ương 21 (1973) cũng kiểm điểm những khuyết điểm trong đánh giá tình hình và chỉ đạo sau Mậu Thân 1968. [6]\n\nTừ những hạn chế đó rút ra yêu cầu đánh giá khách quan tương quan lực lượng, thường xuyên tổng kết thực tiễn và kịp thời bổ sung chủ trương, phương pháp chỉ đạo theo tình hình cụ thể.\n\nVI. BÀI HỌC KINH NGHIỆM\n\nMột là, giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội, huy động sức mạnh toàn dân, cả nước đánh Mỹ. Hai là, tìm ra phương pháp đấu tranh đúng đắn, sáng tạo; thực hiện khởi nghĩa toàn dân, chiến tranh nhân dân và phương pháp cách mạng tổng hợp. [1, tr. 235]\n\nBa là, coi trọng công tác tổ chức chiến đấu, sự lãnh đạo của tổ chức đảng các cấp, từng bước tạo thắng lợi đến thắng lợi hoàn toàn. Bốn là, chú trọng xây dựng Đảng, xây dựng lực lượng cách mạng và tranh thủ tối đa sự đồng tình, ủng hộ quốc tế. [1, tr. 235]\n\nKẾT LUẬN\n\nĐường lối kháng chiến chống Mỹ, cứu nước của Đảng giai đoạn 1954–1975 là quá trình bổ sung, phát triển liên tục trong điều kiện đất nước tạm thời chia làm hai miền và các chiến lược chiến tranh của Mỹ ngày càng thay đổi. Mục tiêu độc lập, thống nhất được giữ vững; nhiệm vụ và phương pháp đấu tranh được điều chỉnh theo từng giai đoạn.\n\nNghị quyết Trung ương 15 (1959) đánh dấu bước chuyển phương pháp đấu tranh ở miền Nam; Hội nghị Trung ương 12 (1965) xác định quyết tâm và phương châm kháng chiến trên phạm vi cả nước; Hội nghị Trung ương 13 (1967) đẩy mạnh đấu tranh ngoại giao, phối hợp với quân sự và chính trị. Hội nghị Trung ương 21 (1973) giữ vững chiến lược tiến công, tạo tiền đề cho quyết tâm giải phóng miền Nam năm 1975.\n\nThắng lợi của cuộc kháng chiến gắn với sức mạnh đại đoàn kết toàn dân tộc, sự phối hợp hai miền và các mặt trận đấu tranh, cùng sự ủng hộ quốc tế. Những thành công và hạn chế trong chỉ đạo để lại các bài học quan trọng về độc lập, tự chủ, sáng tạo và đánh giá đúng thực tiễn.\n\nTÀI LIỆU THAM KHẢO\n\n[1] Bộ Giáo dục và Đào tạo (2021). Giáo trình Lịch sử Đảng Cộng sản Việt Nam (dành cho bậc đại học hệ không chuyên lý luận chính trị). NXB Chính trị quốc gia Sự thật, Hà Nội. ISBN 978-604-57-6590-6. Phần sử dụng: tr. 180–235.\n\n[2] Đảng Cộng sản Việt Nam. Nghị quyết Hội nghị Trung ương lần thứ 15 (mở rộng), khóa II (1959). Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[3] Đảng Cộng sản Việt Nam. Niên biểu toàn khóa III, các Hội nghị Trung ương lần thứ 11 và 12 năm 1965. Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[4] Đảng Cộng sản Việt Nam. Nghị quyết số 155-NQ/TW ngày 27/1/1967 về đẩy mạnh đấu tranh ngoại giao, Hội nghị Trung ương 13 khóa III. Văn kiện Đảng Toàn tập, trích tại Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[5] Đảng Cộng sản Việt Nam. Nghị quyết Hội nghị Trung ương lần thứ 14 (tháng 1/1968). Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[6] Đảng Cộng sản Việt Nam. Nghị quyết số 227-NQ/TW ngày 13/10/1973, Hội nghị Trung ương 21 khóa III. Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức",
+    "chunks": [
+      {
+        "chunkId": "C1",
+        "index": 1,
+        "content": "ĐẠI HỌC ĐÀ NẴNG\n\nTRƯỜNG ĐẠI HỌC SƯ PHẠM\n\n──────────────────────────\n\nĐỀ TÀI\n\nPHÂN TÍCH ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ,\n\nCỨU NƯỚC, THỐNG NHẤT ĐẤT NƯỚC\n\n(1954–1975)\n\nHọc phần\n\n: Lịch sử Đảng Cộng sản Việt Nam\n\nNhóm thực hiện\n\n: Nhóm 1\n\nThành viên\n\n: Nguyễn Hữu TàiTrần Hồ Trung HậuPhạm Hồng PhongHoàng Gia BảoDương Bảo Duy\n\nĐà Nẵng, tháng 11 năm 2026\n\nMỤC LỤC\n\nI. MỞ ĐẦU 3\n\nII. BỐI CẢNH VÀ QUÁ TRÌNH HÌNH THÀNH ĐƯỜNG LỐI (1954–1960) 4\n\n1. Tình hình quốc tế 4\n\n2. Tình hình trong nước 4\n\n3. Chủ trương của Đảng giai đoạn 1954–1958 5\n\n4. Hội nghị Trung ương 15 khóa II (tháng 1/1959) 6\n\n5. Đại hội đại biểu toàn quốc lần thứ III (9/1960) 7\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN 7\n\n1.",
+        "charCount": 689
+      },
+      {
+        "chunkId": "C2",
+        "index": 2,
+        "content": "hội đại biểu toàn quốc lần thứ III (9/1960) 7\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN 7\n\n1. Mục tiêu chiến lược 7\n\n2. Nhiệm vụ cách mạng ở hai miền 7\n\n3. Phương pháp đấu tranh 7\n\nIV. QUÁ TRÌNH THỰC HIỆN ĐƯỜNG LỐI (1961–1975) 8\n\n1. Giai đoạn 1961–1965: Chiến tranh đặc biệt 8\n\n2. Giai đoạn 1965–1968: Chiến tranh cục bộ 9\n\n3. Giai đoạn 1969–1973: Việt Nam hóa chiến tranh 10\n\n4. Giai đoạn 1973–1975: Giải phóng miền Nam 11\n\nV. KẾT QUẢ, Ý NGHĨA VÀ ĐÁNH GIÁ 12\n\nVI. BÀI HỌC KINH NGHIỆM 13\n\nKẾT LUẬN 13\n\nTÀI LIỆU THAM KHẢO 14\n\nI. MỞ ĐẦU\n\nCuộc kháng chiến chống Mỹ, cứu nước (1954–1975) diễn ra trong hoàn cảnh đất nước tạm thời bị chia làm hai miền sau Hiệp định Giơnevơ.",
+        "charCount": 675
+      },
+      {
+        "chunkId": "C3",
+        "index": 3,
+        "content": "ớc (1954–1975) diễn ra trong hoàn cảnh đất nước tạm thời bị chia làm hai miền sau Hiệp định Giơnevơ. Miền Bắc được hoàn toàn giải phóng, tiến hành xây dựng chủ nghĩa xã hội và trở thành hậu phương của cách mạng cả nước; miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân, đấu tranh chống sự thống trị của đế quốc Mỹ và chính quyền Sài Gòn. Hai nhiệm vụ khác nhau nhưng thống nhất trong mục tiêu hòa bình, độc lập và thống nhất Tổ quốc. [1, tr. 180–235]\n\nBài báo cáo phân tích hoàn cảnh lịch sử, quá trình hình thành và phát triển đường lối, cùng việc Đảng chỉ đạo thực hiện kháng chiến chống Mỹ qua các giai đoạn 1954–1975.",
+        "charCount": 625
+      },
+      {
+        "chunkId": "C4",
+        "index": 4,
+        "content": "triển đường lối, cùng việc Đảng chỉ đạo thực hiện kháng chiến chống Mỹ qua các giai đoạn 1954–1975. Trọng tâm là Hội nghị Trung ương 15 (1959), Hội nghị Trung ương 12 khóa III (1965), Hội nghị Trung ương 13 khóa III (1967), bên cạnh Đại hội III (1960), Hội nghị Trung ương 21 (1973) và quyết tâm giải phóng miền Nam năm 1975.\n\nNguồn chính là Giáo trình Lịch sử Đảng Cộng sản Việt Nam do Bộ Giáo dục và Đào tạo biên soạn, NXB Chính trị quốc gia Sự thật, năm 2021 (tr. 180–235). Các văn kiện Đảng công bố trên Cổng Tư liệu – Văn kiện Đảng được dùng để kiểm tra chính xác nghị quyết và chủ trương của các hội nghị trọng tâm.",
+        "charCount": 621
+      },
+      {
+        "chunkId": "C5",
+        "index": 5,
+        "content": "Văn kiện Đảng được dùng để kiểm tra chính xác nghị quyết và chủ trương của các hội nghị trọng tâm.\n\nCác hội nghị, đại hội và cuộc họp của Đảng có liên quan đến đường lối kháng chiến chống Mỹ được nêu đầy đủ trong Bảng 1. Trong đó, báo cáo chỉ phân tích sâu ba hội nghị trọng tâm là Hội nghị Trung ương 15 (1/1959), 12 (12/1965) và 13 (1/1967); các mốc còn lại được nêu tóm lược để làm rõ mạch phát triển của đường lối.\n\nBảng 1. Các hội nghị tiêu biểu của Đảng trong giai đoạn 1954–1975\n\nThời gian\n\nHội nghị\n\nNội dung chính\n\nMức độ trình bày\n\n7/1954\n\nHội nghị Trung ương 6 khóa II (mở rộng)\n\nXác định phương hướng mới sau Hiệp định Giơnevơ\n\nNêu tóm lược\n\n3/1955, 8/1955\n\nHội nghị Trung ương 7 và 8",
+        "charCount": 696
+      },
+      {
+        "chunkId": "C6",
+        "index": 6,
+        "content": "nh phương hướng mới sau Hiệp định Giơnevơ\n\nNêu tóm lược\n\n3/1955, 8/1955\n\nHội nghị Trung ương 7 và 8\n\nCủng cố miền Bắc; giữ vững, đẩy mạnh đấu tranh ở miền Nam\n\nNêu tóm lược\n\n1/1959\n\nHội nghị Trung ương 15 khóa II\n\nCon đường cách mạng miền Nam: bạo lực cách mạng, kết hợp lực lượng chính trị với vũ trang\n\nPhân tích trọng tâm\n\n9/1960\n\nĐại hội đại biểu toàn quốc lần thứ III\n\nHai chiến lược cách mạng ở hai miền, một mục tiêu chung\n\nNêu tóm lược\n\n3/1965\n\nHội nghị Trung ương 11 khóa III\n\nChuyển hướng chỉ đạo khi Mỹ đưa quân chiến đấu vào miền Nam\n\nNêu tóm lược\n\n12/1965\n\nHội nghị Trung ương 12 khóa III\n\nQuyết tâm đánh Mỹ, thắng Mỹ; phương châm kháng chiến trên phạm vi cả nước\n\nPhân tích trọng tâm",
+        "charCount": 697
+      },
+      {
+        "chunkId": "C7",
+        "index": 7,
+        "content": "III\n\nQuyết tâm đánh Mỹ, thắng Mỹ; phương châm kháng chiến trên phạm vi cả nước\n\nPhân tích trọng tâm\n\n1/1967\n\nHội nghị Trung ương 13 khóa III\n\nĐẩy mạnh đấu tranh ngoại giao, phối hợp với đấu tranh quân sự và chính trị\n\nPhân tích trọng tâm\n\n1/1968\n\nHội nghị Trung ương 14 khóa III\n\nChủ trương Tổng tiến công và nổi dậy Tết Mậu Thân\n\nNêu tóm lược\n\n7/1973\n\nHội nghị Trung ương 21 khóa III\n\nGiữ vững chiến lược tiến công sau Hiệp định Paris\n\nNêu tóm lược\n\n9/1974 – 1/1975\n\nBộ Chính trị (hai đợt)\n\nKế hoạch giải phóng miền Nam trong 1975–1976, sẵn sàng thực hiện ngay trong 1975\n\nNêu tóm lược\n\nII. BỐI CẢNH VÀ QUÁ TRÌNH HÌNH THÀNH ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954–1960)\n\n1. Tình hình quốc tế",
+        "charCount": 699
+      },
+      {
+        "chunkId": "C8",
+        "index": 8,
+        "content": "VÀ QUÁ TRÌNH HÌNH THÀNH ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC (1954–1960)\n\n1. Tình hình quốc tế\n\nTrên trường quốc tế, hệ thống xã hội chủ nghĩa tiếp tục lớn mạnh về kinh tế, quân sự, khoa học – kỹ thuật; phong trào giải phóng dân tộc phát triển, phong trào hòa bình và dân chủ lên cao. Tuy nhiên, thế giới ở trong thời kỳ Chiến tranh lạnh, chạy đua vũ trang; Mỹ là cường quốc có chiến lược toàn cầu chống cách mạng và phong trào giải phóng dân tộc. [1, tr. 180–181]\n\nSự bất đồng, chia rẽ trong hệ thống các nước xã hội chủ nghĩa, nhất là giữa Liên Xô và Trung Quốc, cũng tác động tới cách mạng Việt Nam.",
+        "charCount": 606
+      },
+      {
+        "chunkId": "C9",
+        "index": 9,
+        "content": "các nước xã hội chủ nghĩa, nhất là giữa Liên Xô và Trung Quốc, cũng tác động tới cách mạng Việt Nam. Vì vậy, việc tranh thủ sự giúp đỡ quốc tế phải gắn với giữ vững độc lập, tự chủ của đường lối. [1, tr. 180–181]\n\n2. Tình hình trong nước\n\nSau Hiệp định Giơnevơ tháng 7/1954, Việt Nam tạm thời phân thành hai vùng tập kết quân sự: miền Bắc được giải phóng, còn ở miền Nam, Mỹ ngày càng can thiệp và hậu thuẫn chính quyền Sài Gòn. Giới tuyến quân sự tạm thời không phải biên giới quốc gia. [1, tr. 180–189]\n\nỞ miền Bắc, nhiệm vụ khẩn thiết là hàn gắn hậu quả chiến tranh, khôi phục sản xuất và ổn định đời sống.",
+        "charCount": 609
+      },
+      {
+        "chunkId": "C10",
+        "index": 10,
+        "content": "iền Bắc, nhiệm vụ khẩn thiết là hàn gắn hậu quả chiến tranh, khôi phục sản xuất và ổn định đời sống. Cơ sở vật chất – kỹ thuật yếu kém và những khó khăn trong công tác tổ chức, quản lý đặt ra yêu cầu củng cố chính quyền, phát triển kinh tế và từng bước chuẩn bị điều kiện đi lên chủ nghĩa xã hội. [1, tr. 180–186]\n\nỞ miền Nam, Mỹ từng bước thay thế ảnh hưởng của Pháp, hậu thuẫn chính quyền Ngô Đình Diệm; các cuộc đàn áp phong trào yêu nước và việc ngăn cản tổng tuyển cử làm cho nhiệm vụ đấu tranh đòi thi hành Hiệp định, giữ gìn lực lượng cách mạng trở nên cấp bách. [1, tr. 187–191]",
+        "charCount": 586
+      },
+      {
+        "chunkId": "C11",
+        "index": 11,
+        "content": "vụ đấu tranh đòi thi hành Hiệp định, giữ gìn lực lượng cách mạng trở nên cấp bách. [1, tr. 187–191]\n\nTừ hoàn cảnh hai miền, yêu cầu đặt ra là giữ vững mục tiêu độc lập dân tộc và thống nhất đất nước, đồng thời lựa chọn nhiệm vụ, phương pháp cách mạng phù hợp với điều kiện cụ thể của từng miền. Đường lối được hình thành và bổ sung qua các hội nghị, nghị quyết và thực tiễn đấu tranh.\n\n3. Chủ trương của Đảng trong giai đoạn 1954–1958\n\nTháng 9/1954, Bộ Chính trị chủ trương hàn gắn vết thương chiến tranh, khôi phục kinh tế, trước hết là sản xuất nông nghiệp, ổn định đời sống và xã hội ở miền Bắc.",
+        "charCount": 598
+      },
+      {
+        "chunkId": "C12",
+        "index": 12,
+        "content": "tranh, khôi phục kinh tế, trước hết là sản xuất nông nghiệp, ổn định đời sống và xã hội ở miền Bắc. Hội nghị Trung ương 7 (3/1955) và 8 (8/1955) nhấn mạnh phải củng cố miền Bắc, đồng thời giữ vững và đẩy mạnh đấu tranh ở miền Nam. [1, tr. 181–190]\n\nTrong giai đoạn 1954–1958, Đảng lãnh đạo khôi phục kinh tế, cải tạo xã hội chủ nghĩa từng bước ở miền Bắc, đồng thời đấu tranh chính trị, giữ gìn lực lượng ở miền Nam. Chủ trương được phát triển dần qua các hội nghị Trung ương và Bộ Chính trị, đặt cơ sở cho những quyết sách tiếp theo. [1, tr. 182–190]\n\n3.1. Miền Bắc – xây dựng và củng cố hậu phương",
+        "charCount": 599
+      },
+      {
+        "chunkId": "C13",
+        "index": 13,
+        "content": "sở cho những quyết sách tiếp theo. [1, tr. 182–190]\n\n3.1. Miền Bắc – xây dựng và củng cố hậu phương\n\nMiền Bắc tập trung khôi phục nông nghiệp, công nghiệp, giao thông vận tải; ổn định đời sống, phát triển văn hóa, giáo dục, y tế. Sau cải cách ruộng đất, Đảng đã kiểm điểm, tổ chức sửa chữa những sai lầm trong chỉ đạo thực hiện, đồng thời tiếp tục củng cố tổ chức và nền kinh tế miền Bắc. [1, tr. 182–186]\n\nTừ thực tiễn khôi phục kinh tế và xây dựng chế độ mới, miền Bắc từng bước được củng cố thành căn cứ địa và hậu phương cho cuộc đấu tranh giải phóng miền Nam. Công cuộc xây dựng miền Bắc có ý nghĩa chiến lược đối với toàn bộ cách mạng Việt Nam.\n\n3.2.",
+        "charCount": 656
+      },
+      {
+        "chunkId": "C14",
+        "index": 14,
+        "content": "iền Nam. Công cuộc xây dựng miền Bắc có ý nghĩa chiến lược đối với toàn bộ cách mạng Việt Nam.\n\n3.2. Miền Nam – đấu tranh chính trị, giữ gìn lực lượng\n\nỞ miền Nam, Đảng chủ trương đấu tranh đòi thi hành Hiệp định Giơnevơ, hiệp thương tổng tuyển cử, đòi các quyền dân sinh, dân chủ, chống khủng bố, đồng thời giữ gìn lực lượng cách mạng. Nhiều tổ chức chuyển vào hoạt động bí mật để bám dân, bám đất. [1, tr. 187–190]\n\nChính sách đàn áp ngày càng quyết liệt của chính quyền Ngô Đình Diệm làm phong trào cách mạng chịu tổn thất nặng nề và đặt ra yêu cầu tìm phương pháp đấu tranh phù hợp hơn. Thực tiễn này là một cơ sở quan trọng dẫn tới Nghị quyết Trung ương 15 năm 1959.\n\n3.3.",
+        "charCount": 677
+      },
+      {
+        "chunkId": "C15",
+        "index": 15,
+        "content": "phù hợp hơn. Thực tiễn này là một cơ sở quan trọng dẫn tới Nghị quyết Trung ương 15 năm 1959.\n\n3.3. Yêu cầu đặt ra đối với cách mạng Việt Nam\n\nCách mạng Việt Nam đứng trước nhiệm vụ vừa xây dựng, bảo vệ miền Bắc, vừa tiếp tục đấu tranh giải phóng miền Nam. Đường lối cần xác định đúng đặc điểm từng miền nhưng không tách rời mục tiêu thống nhất đất nước; phải giải quyết mối quan hệ giữa hậu phương và tiền tuyến, giữa thực lực trong nước và sự ủng hộ quốc tế.\n\nVề phương pháp, Đảng phải xuất phát từ thực tiễn để lựa chọn hình thức đấu tranh phù hợp, kết hợp đấu tranh chính trị và lực lượng vũ trang khi điều kiện cho phép, đồng thời bảo toàn và phát triển lực lượng cách mạng.",
+        "charCount": 679
+      },
+      {
+        "chunkId": "C16",
+        "index": 16,
+        "content": "và lực lượng vũ trang khi điều kiện cho phép, đồng thời bảo toàn và phát triển lực lượng cách mạng.\n\nSau tháng 7/1954, Đảng chủ trương đòi thực hiện Hiệp định Giơnevơ, giữ gìn hòa bình, phấn đấu thống nhất nước nhà; song song với đó là củng cố miền Bắc, duy trì tổ chức và phong trào cách mạng ở miền Nam. Trước sự đàn áp, các lực lượng cách mạng từng bước chuyển sang hình thức tổ chức, phương pháp phù hợp hơn. [1, tr. 180–193]\n\nChủ trương giai đoạn đầu chú trọng đấu tranh chính trị và bảo toàn lực lượng; từ kinh nghiệm thực tiễn và biến đổi của tình hình, Đảng tiếp tục bổ sung tư duy, chuẩn bị cho bước chuyển trong phương pháp đấu tranh những năm 1959–1960.\n\n4.",
+        "charCount": 668
+      },
+      {
+        "chunkId": "C17",
+        "index": 17,
+        "content": "ếp tục bổ sung tư duy, chuẩn bị cho bước chuyển trong phương pháp đấu tranh những năm 1959–1960.\n\n4. Hội nghị Trung ương 15 khóa II (tháng 1/1959)\n\nBối cảnh: Chính quyền Ngô Đình Diệm đẩy mạnh đàn áp phong trào yêu nước, chống phá việc thực hiện Hiệp định Giơnevơ. Thực tiễn đấu tranh ở miền Nam đòi hỏi Đảng xác định phương hướng cách mạng phù hợp để giải phóng miền Nam, thống nhất đất nước.",
+        "charCount": 393
+      },
+      {
+        "chunkId": "C18",
+        "index": 18,
+        "content": "m đòi hỏi Đảng xác định phương hướng cách mạng phù hợp để giải phóng miền Nam, thống nhất đất nước.\n\nNội dung cơ bản: Hội nghị Trung ương 15 khóa II (1/1959) xác định tiếp tục cách mạng dân tộc dân chủ nhân dân ở miền Nam; sử dụng bạo lực cách mạng dựa vào sức mạnh quần chúng, với hai lực lượng chính trị và vũ trang, kết hợp đấu tranh chính trị với đấu tranh quân sự nhằm tiến tới giành chính quyền về tay nhân dân. [1, tr. 191–192] [2]\n\nBước phát triển trong chủ trương: Nghị quyết không phủ nhận vai trò của đấu tranh chính trị, mà xác lập việc kết hợp lực lượng chính trị với lực lượng vũ trang trong bối cảnh đối phương sử dụng bạo lực đàn áp.",
+        "charCount": 649
+      },
+      {
+        "chunkId": "C19",
+        "index": 19,
+        "content": "kết hợp lực lượng chính trị với lực lượng vũ trang trong bối cảnh đối phương sử dụng bạo lực đàn áp. Đó là sự điều chỉnh phương pháp đấu tranh xuất phát từ yêu cầu thực tiễn.\n\nÝ nghĩa: Nghị quyết Trung ương 15 tạo cơ sở cho phong trào Đồng khởi 1959–1960, tiêu biểu là Đồng khởi Bến Tre ngày 17/1/1960. Thắng lợi Đồng khởi đưa cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công. [1, tr. 191–192]\n\nĐánh giá: Đây là một bước chuyển quan trọng của đường lối cách mạng miền Nam, thể hiện sự gắn kết giữa chủ trương của Đảng với diễn biến thực tế của phong trào quần chúng.\n\n5. Đại hội đại biểu toàn quốc lần thứ III của Đảng (tháng 9/1960)",
+        "charCount": 647
+      },
+      {
+        "chunkId": "C20",
+        "index": 20,
+        "content": "ực tế của phong trào quần chúng.\n\n5. Đại hội đại biểu toàn quốc lần thứ III của Đảng (tháng 9/1960)\n\nĐại hội III (9/1960) xác định đồng thời thực hiện hai chiến lược cách mạng: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam. Hai chiến lược có nhiệm vụ cụ thể khác nhau nhưng hướng tới mục tiêu chung là giải phóng miền Nam, hòa bình, thống nhất đất nước. [1, tr. 193–196]",
+        "charCount": 411
+      },
+      {
+        "chunkId": "C21",
+        "index": 21,
+        "content": "ng hướng tới mục tiêu chung là giải phóng miền Nam, hòa bình, thống nhất đất nước. [1, tr. 193–196]\n\nĐại hội xác định cách mạng xã hội chủ nghĩa ở miền Bắc giữ vai trò quyết định nhất đối với sự phát triển của toàn bộ cách mạng Việt Nam và sự nghiệp thống nhất nước nhà; cách mạng dân tộc dân chủ nhân dân ở miền Nam giữ vai trò quyết định trực tiếp đối với sự nghiệp giải phóng miền Nam, thực hiện hòa bình, thống nhất nước nhà. [1, tr. 193–196]\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC\n\n1. Mục tiêu chiến lược",
+        "charCount": 537
+      },
+      {
+        "chunkId": "C22",
+        "index": 22,
+        "content": "193–196]\n\nIII. NỘI DUNG CƠ BẢN CỦA ĐƯỜNG LỐI KHÁNG CHIẾN CHỐNG MỸ, CỨU NƯỚC\n\n1. Mục tiêu chiến lược\n\nMục tiêu xuyên suốt của đường lối là bảo vệ và xây dựng miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới hòa bình, thống nhất Tổ quốc. Trong từng giai đoạn, Đảng xác định nhiệm vụ cụ thể theo diễn biến tình hình.\n\nĐường lối kháng chiến vừa kiên định mục tiêu chiến lược, vừa điều chỉnh phương pháp tổ chức đấu tranh trước các chiến lược chiến tranh của Mỹ. Vì thế, cần xem xét mục tiêu cùng với nhiệm vụ hai miền và phương pháp đấu tranh, thay vì tách rời từng nội dung. [1, tr. 193–211]\n\n2. Nhiệm vụ cách mạng ở hai miền",
+        "charCount": 674
+      },
+      {
+        "chunkId": "C23",
+        "index": 23,
+        "content": "pháp đấu tranh, thay vì tách rời từng nội dung. [1, tr. 193–211]\n\n2. Nhiệm vụ cách mạng ở hai miền\n\nTừ Đại hội III, nhiệm vụ của hai miền được xác lập trong quan hệ thống nhất: miền Bắc xây dựng chủ nghĩa xã hội, tạo cơ sở vật chất và chính trị cho cách mạng cả nước; miền Nam tiếp tục cách mạng dân tộc dân chủ nhân dân, trực tiếp thực hiện nhiệm vụ giải phóng miền Nam. [1, tr. 193–196]\n\nĐiểm cốt lõi không phải là hai nhiệm vụ tách biệt, mà là sự phối hợp giữa hậu phương miền Bắc với tiền tuyến miền Nam theo yêu cầu thực tiễn của từng giai đoạn kháng chiến.\n\n3. Phương pháp đấu tranh",
+        "charCount": 588
+      },
+      {
+        "chunkId": "C24",
+        "index": 24,
+        "content": "iền tuyến miền Nam theo yêu cầu thực tiễn của từng giai đoạn kháng chiến.\n\n3. Phương pháp đấu tranh\n\nPhương pháp đấu tranh được phát triển theo tình hình: kết hợp đấu tranh chính trị với đấu tranh vũ trang, phát huy chiến tranh nhân dân; đồng thời coi trọng đấu tranh ngoại giao để tạo sức mạnh tổng hợp. Các hình thức đấu tranh bổ sung, hỗ trợ lẫn nhau. [1, tr. 206–211]\n\nĐảng chủ trương dựa vào sức mình là chính và tranh thủ sự ủng hộ quốc tế; phát huy đại đoàn kết toàn dân, phối hợp sức mạnh của cả hai miền, xây dựng lực lượng và nắm bắt thời cơ để từng bước giành thắng lợi.",
+        "charCount": 581
+      },
+      {
+        "chunkId": "C25",
+        "index": 25,
+        "content": "i hợp sức mạnh của cả hai miền, xây dựng lực lượng và nắm bắt thời cơ để từng bước giành thắng lợi.\n\nTrong thời kỳ chiến tranh mở rộng, sự phối hợp giữa đấu tranh quân sự, chính trị và ngoại giao ngày càng được phát huy; thắng lợi trên chiến trường tạo điều kiện thuận lợi cho đấu tranh trên bàn đàm phán.\n\nIV. QUÁ TRÌNH THỰC HIỆN ĐƯỜNG LỐI (1961–1975)\n\n1. Giai đoạn 1961–1965: Đánh bại chiến lược “Chiến tranh đặc biệt”\n\nSau Đồng khởi, cục diện miền Nam chuyển biến. Mỹ triển khai chiến lược “Chiến tranh đặc biệt”, sử dụng quân đội Sài Gòn là lực lượng chủ yếu với cố vấn, vũ khí và phương tiện chiến tranh Mỹ.",
+        "charCount": 612
+      },
+      {
+        "chunkId": "C26",
+        "index": 26,
+        "content": "ệt”, sử dụng quân đội Sài Gòn là lực lượng chủ yếu với cố vấn, vũ khí và phương tiện chiến tranh Mỹ. Đảng tiếp tục cụ thể hóa phương châm đấu tranh phù hợp trong điều kiện lực lượng vũ trang và phong trào quần chúng cùng phát triển. [1, tr. 200–205]\n\nChỉ đạo đấu tranh ở miền Nam chú trọng ba mũi giáp công (quân sự, chính trị, binh vận), trên ba vùng chiến lược; phối hợp xây dựng lực lượng với chống dồn dân, phá “ấp chiến lược”. [1, tr. 201–205]\n\nĐảng chủ trương đẩy mạnh đấu tranh cách mạng ở miền Nam, xây dựng lực lượng vũ trang, kết hợp với hoạt động chính trị và binh vận của quần chúng.",
+        "charCount": 595
+      },
+      {
+        "chunkId": "C27",
+        "index": 27,
+        "content": "ở miền Nam, xây dựng lực lượng vũ trang, kết hợp với hoạt động chính trị và binh vận của quần chúng. Tại miền Bắc, nhiệm vụ xây dựng kinh tế, tăng cường quốc phòng và tổ chức chi viện là điều kiện quan trọng để giữ thế phát triển lâu dài. [1, tr. 200–205]\n\nVề nghệ thuật chỉ đạo, cần tận dụng địa bàn nông thôn, đô thị và miền núi, tránh đối phương tập trung quân lực, đồng thời xây dựng vùng căn cứ và cơ sở chính trị. Việc kết hợp giữa “ba mũi giáp công” và các vùng chiến lược giúp tạo áp lực trên nhiều phương diện đối với chiến lược của Mỹ.",
+        "charCount": 545
+      },
+      {
+        "chunkId": "C28",
+        "index": 28,
+        "content": "giáp công” và các vùng chiến lược giúp tạo áp lực trên nhiều phương diện đối với chiến lược của Mỹ.\n\nTrên chiến trường, quân và dân miền Nam phát triển chiến tranh nhân dân, chống càn quét, phá ấp chiến lược và từng bước đánh bại các hoạt động quân sự của quân đội Sài Gòn có Mỹ hỗ trợ. Những chiến thắng tiêu biểu như Ấp Bắc (1963), Bình Giã (1964–1965), Ba Gia và Đồng Xoài (1965) phản ánh sự trưởng thành của lực lượng cách mạng. [1, tr. 200–205]\n\nVề ý nghĩa, thất bại của chiến lược “Chiến tranh đặc biệt” buộc Mỹ chuyển sang “Chiến tranh cục bộ” với sự tham chiến trực tiếp của quân Mỹ.",
+        "charCount": 591
+      },
+      {
+        "chunkId": "C29",
+        "index": 29,
+        "content": "ến tranh đặc biệt” buộc Mỹ chuyển sang “Chiến tranh cục bộ” với sự tham chiến trực tiếp của quân Mỹ. Điều đó làm cuộc kháng chiến bước vào giai đoạn mới: cả miền Nam và miền Bắc đều trở thành địa bàn chịu tác động trực tiếp của chiến tranh. [1, tr. 200–205]\n\n2. Giai đoạn 1965–1968: Đánh bại chiến lược “Chiến tranh cục bộ”\n\nNăm 1965, Mỹ đổ quân chiến đấu trực tiếp vào miền Nam và mở rộng chiến tranh phá hoại ra miền Bắc. Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) là cơ sở xác lập, bổ sung đường lối kháng chiến trên phạm vi cả nước.",
+        "charCount": 541
+      },
+      {
+        "chunkId": "C30",
+        "index": 30,
+        "content": "ng 11 (3/1965) và 12 (12/1965) là cơ sở xác lập, bổ sung đường lối kháng chiến trên phạm vi cả nước. Bên cạnh đó, Hội nghị Trung ương 13 (1/1967) thúc đẩy mặt trận ngoại giao, còn Hội nghị Trung ương 14 (1/1968) quyết định chủ trương Tổng tiến công và nổi dậy Tết Mậu Thân. [1, tr. 206–219]\n\nĐây là giai đoạn phát triển rõ nét phương pháp cách mạng tổng hợp: kết hợp chiến tranh nhân dân, sức mạnh hậu phương và mặt trận ngoại giao để đối phó hình thức leo thang cao hơn của chiến tranh.\n\n2.1. Hội nghị Trung ương 12 khóa III (tháng 12/1965)",
+        "charCount": 541
+      },
+      {
+        "chunkId": "C31",
+        "index": 31,
+        "content": "hình thức leo thang cao hơn của chiến tranh.\n\n2.1. Hội nghị Trung ương 12 khóa III (tháng 12/1965)\n\nBối cảnh: Sau khi “Chiến tranh đặc biệt” thất bại, Mỹ chuyển sang “Chiến tranh cục bộ”, đưa quân chiến đấu vào miền Nam và dùng không quân, hải quân đánh phá miền Bắc. Hội nghị Trung ương 11 (3/1965) đã nêu những nội dung cơ bản về chuyển hướng chỉ đạo; Hội nghị Trung ương 12 (12/1965) tiếp tục khẳng định và hoàn chỉnh quyết tâm chiến lược đánh Mỹ và thắng Mỹ. [1, tr. 206–211] [3]",
+        "charCount": 483
+      },
+      {
+        "chunkId": "C32",
+        "index": 32,
+        "content": "5) tiếp tục khẳng định và hoàn chỉnh quyết tâm chiến lược đánh Mỹ và thắng Mỹ. [1, tr. 206–211] [3]\n\nMục tiêu chiến lược: Kiên quyết đánh bại cuộc chiến tranh xâm lược của Mỹ trong mọi tình huống, bảo vệ miền Bắc, giải phóng miền Nam, hoàn thành cách mạng dân tộc dân chủ nhân dân trong cả nước, tiến tới hòa bình, thống nhất. [1, tr. 206–211]\n\nPhương châm chiến lược: Đánh lâu dài, dựa vào sức mình là chính, càng đánh càng mạnh; đồng thời tập trung lực lượng của hai miền, tranh thủ thời cơ giành thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam. [1, tr. 206–211]",
+        "charCount": 595
+      },
+      {
+        "chunkId": "C33",
+        "index": 33,
+        "content": "nh thắng lợi quyết định trong thời gian tương đối ngắn trên chiến trường miền Nam. [1, tr. 206–211]\n\nĐối với miền Nam: Giữ vững và phát triển thế tiến công, kết hợp đấu tranh quân sự với đấu tranh chính trị, thực hiện ba mũi giáp công trên ba vùng chiến lược. Đối với miền Bắc: Chuyển hướng xây dựng kinh tế trong điều kiện có chiến tranh, tăng cường quốc phòng, chống chiến tranh phá hoại và chi viện tối đa cho miền Nam. [1, tr. 206–211]\n\nQuan hệ hai miền: Miền Nam là tiền tuyến lớn, miền Bắc là hậu phương lớn. Bảo vệ miền Bắc và giải phóng miền Nam là hai nhiệm vụ mật thiết gắn bó, không tách rời; vừa đánh bại chiến tranh phá hoại vừa tiếp tục xây dựng miền Bắc vững mạnh. [1, tr. 206–211]",
+        "charCount": 696
+      },
+      {
+        "chunkId": "C34",
+        "index": 34,
+        "content": "h rời; vừa đánh bại chiến tranh phá hoại vừa tiếp tục xây dựng miền Bắc vững mạnh. [1, tr. 206–211]\n\nÝ nghĩa: Hội nghị Trung ương 11 (3/1965) và 12 (12/1965) thể hiện đường lối chiến tranh nhân dân toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính trong hoàn cảnh cả nước có chiến tranh.\n\n2.2. Hội nghị Trung ương 13 khóa III (tháng 1/1967)\n\nBối cảnh: Chiến lược “Chiến tranh cục bộ” không đạt được mục tiêu như Mỹ dự tính; cuộc đấu tranh của nhân dân Việt Nam trên chiến trường tạo cơ sở để chủ động mở rộng đấu tranh trên mặt trận ngoại giao.",
+        "charCount": 550
+      },
+      {
+        "chunkId": "C35",
+        "index": 35,
+        "content": "ân dân Việt Nam trên chiến trường tạo cơ sở để chủ động mở rộng đấu tranh trên mặt trận ngoại giao.\n\nChủ trương: Theo Nghị quyết số 155-NQ/TW ngày 27/1/1967, Hội nghị Trung ương 13 khóa III chủ trương đẩy mạnh đấu tranh ngoại giao, chủ động tiến công đối phương trên mặt trận ngoại giao. Đấu tranh ngoại giao phải phối hợp với đấu tranh quân sự và chính trị; thắng lợi trên chiến trường tạo chỗ dựa cho ngoại giao. [4]\n\nQuan hệ các mặt trận: Đấu tranh ngoại giao phối hợp với đấu tranh quân sự và chính trị, góp phần làm rõ lập trường của Việt Nam và tranh thủ sự ủng hộ quốc tế. Kết quả trên chiến trường là chỗ dựa cho hiệu quả của đàm phán.",
+        "charCount": 643
+      },
+      {
+        "chunkId": "C36",
+        "index": 36,
+        "content": "Nam và tranh thủ sự ủng hộ quốc tế. Kết quả trên chiến trường là chỗ dựa cho hiệu quả của đàm phán.\n\nBước phát triển: Hội nghị Trung ương 13 nhấn mạnh tính chủ động của mặt trận ngoại giao, chuẩn bị cơ sở về đường lối cho quá trình đàm phán Việt Nam – Mỹ tại Paris sau đó.\n\nÝ nghĩa: Chủ trương này góp phần hình thành phương thức kết hợp các mặt trận trong quá trình vừa chiến đấu vừa đàm phán; đàm phán chính thức Việt Nam – Mỹ tại Paris bắt đầu từ tháng 5/1968. [4]\n\n2.3. Chủ trương Tổng tiến công và nổi dậy Tết Mậu Thân 1968",
+        "charCount": 528
+      },
+      {
+        "chunkId": "C37",
+        "index": 37,
+        "content": "tại Paris bắt đầu từ tháng 5/1968. [4]\n\n2.3. Chủ trương Tổng tiến công và nổi dậy Tết Mậu Thân 1968\n\nCuối năm 1967, Bộ Chính trị bàn và quyết định chủ trương tổng tiến công; Hội nghị Trung ương 14 khóa III (1/1968) thông qua quyết tâm tiến hành cuộc Tổng tiến công và nổi dậy Tết Mậu Thân, nhằm tạo bước ngoặt chiến lược trong kháng chiến. [1, tr. 216–219] [5]\n\nCuộc Tổng tiến công và nổi dậy Tết Mậu Thân 1968 tiến công đồng loạt nhiều đô thị, trung tâm quân sự, chính trị ở miền Nam, tác động mạnh đến ý chí chiến tranh của Mỹ, góp phần buộc Mỹ chấp nhận đàm phán tại Paris từ tháng 5/1968.",
+        "charCount": 592
+      },
+      {
+        "chunkId": "C38",
+        "index": 38,
+        "content": "ng mạnh đến ý chí chiến tranh của Mỹ, góp phần buộc Mỹ chấp nhận đàm phán tại Paris từ tháng 5/1968. Tuy nhiên, các lực lượng cách mạng cũng chịu tổn thất lớn; đánh giá kết quả phải phản ánh cả thắng lợi và khó khăn. [1, tr. 216–219]\n\n3. Giai đoạn 1969–1973: Đánh bại chiến lược “Việt Nam hóa chiến tranh”\n\nTrước chiến lược “Việt Nam hóa chiến tranh”, Mỹ giảm dần quân chiến đấu trên bộ, tăng cường vai trò của quân đội Sài Gòn với sự hỗ trợ của Mỹ, đồng thời mở rộng chiến tranh ra toàn Đông Dương. Đảng lãnh đạo quân và dân ta củng cố lực lượng, giữ vững và phát triển thế tiến công. [1, tr. 224–229]\n\nGiai đoạn này nổi bật sự phối hợp đấu tranh quân sự, chính trị và ngoại giao.",
+        "charCount": 681
+      },
+      {
+        "chunkId": "C39",
+        "index": 39,
+        "content": "ông. [1, tr. 224–229]\n\nGiai đoạn này nổi bật sự phối hợp đấu tranh quân sự, chính trị và ngoại giao. Những thắng lợi quân sự và cuộc đấu tranh chống bình định tạo điều kiện đánh bại từng bước chiến lược “Việt Nam hóa chiến tranh”, đồng thời tăng thế đấu tranh trên bàn đàm phán Paris.\n\nĐảng chủ trương phát triển lực lượng cách mạng, củng cố vùng giải phóng, chủ động phản công, đánh bại các cuộc hành quân mở rộng chiến tranh, kết hợp với đoàn kết chiến đấu giữa nhân dân Việt Nam, Lào và Campuchia.\n\nỞ miền Bắc, tiếp tục khôi phục và phát triển kinh tế, tăng cường chi viện cho miền Nam; phối hợp mặt trận quân sự với chính trị và ngoại giao, tạo thế mới cho cuộc tiến công chiến lược năm 1972.",
+        "charCount": 696
+      },
+      {
+        "chunkId": "C40",
+        "index": 40,
+        "content": "ợp mặt trận quân sự với chính trị và ngoại giao, tạo thế mới cho cuộc tiến công chiến lược năm 1972. [1, tr. 224–229]\n\n3.1. Cuộc tiến công chiến lược năm 1972\n\nCuộc tiến công chiến lược Xuân – Hè 1972 mở đầu trên hướng chủ yếu Trị – Thiên, sau đó phát triển ở Tây Nguyên, miền Đông Nam Bộ và những địa bàn khác. Quân và dân ta tiến công các tuyến phòng ngự lớn của đối phương, hỗ trợ phong trào đấu tranh ở địa phương, tác động mạnh đến cục diện chiến trường. [1, tr. 227–228]",
+        "charCount": 476
+      },
+      {
+        "chunkId": "C41",
+        "index": 41,
+        "content": "hỗ trợ phong trào đấu tranh ở địa phương, tác động mạnh đến cục diện chiến trường. [1, tr. 227–228]\n\nCuộc tiến công 1972 cùng với thắng lợi của quân và dân miền Bắc chống chiến tranh phá hoại lần thứ hai, đặc biệt trong tháng 12/1972, góp phần thúc đẩy kết quả đấu tranh ngoại giao, dẫn tới việc ký Hiệp định Paris ngày 27/1/1973. [1, tr. 227–228]\n\n3.2. Hiệp định Paris năm 1973 và chuyển biến cục diện\n\nHiệp định Paris ngày 27/1/1973 tạo bước ngoặt lớn của cuộc kháng chiến: Mỹ phải chấm dứt chiến tranh và rút quân khỏi miền Nam Việt Nam. Tuy nhiên, chính quyền Sài Gòn tiếp tục các hoạt động quân sự nhằm lấn chiếm vùng giải phóng, vì vậy chiến tranh chưa chấm dứt. [1, tr. 228–229]",
+        "charCount": 685
+      },
+      {
+        "chunkId": "C42",
+        "index": 42,
+        "content": "oạt động quân sự nhằm lấn chiếm vùng giải phóng, vì vậy chiến tranh chưa chấm dứt. [1, tr. 228–229]\n\nHiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam ghi nhận các nguyên tắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Việt Nam. Thắng lợi ngoại giao này tạo điều kiện thuận lợi hơn cho cách mạng miền Nam tiếp tục đấu tranh. [1, tr. 228–229]\n\nĐảng chủ trương đấu tranh đòi thi hành Hiệp định, đồng thời củng cố và phát triển thực lực, giữ vững các vùng giải phóng, sẵn sàng đối phó hoạt động quân sự của chính quyền Sài Gòn.\n\n4. Giai đoạn 1973–1975: Giải phóng miền Nam, thống nhất đất nước",
+        "charCount": 619
+      },
+      {
+        "chunkId": "C43",
+        "index": 43,
+        "content": "quân sự của chính quyền Sài Gòn.\n\n4. Giai đoạn 1973–1975: Giải phóng miền Nam, thống nhất đất nước\n\nSau Hiệp định Paris, yêu cầu đặt ra là giữ vững thế chiến lược tiến công, chủ động giành dân và quyền làm chủ, chuẩn bị lực lượng, xây dựng thời cơ để đi tới giải phóng hoàn toàn miền Nam.\n\n4.1. Hội nghị Trung ương 21 khóa III (tháng 7/1973)\n\nTháng 7/1973, Hội nghị Trung ương 21 khóa III xác định cách mạng miền Nam tiếp tục con đường bạo lực cách mạng, giữ vững chiến lược tiến công; tập trung đấu tranh giành dân, giành quyền làm chủ và phát triển thực lực cách mạng. Nghị quyết số 227-NQ/TW của Hội nghị được ban hành ngày 13/10/1973. [1, tr. 229–230]",
+        "charCount": 655
+      },
+      {
+        "chunkId": "C44",
+        "index": 44,
+        "content": "lực cách mạng. Nghị quyết số 227-NQ/TW của Hội nghị được ban hành ngày 13/10/1973. [1, tr. 229–230]\n\nÝ nghĩa: Nghị quyết Trung ương 21 đáp ứng tình hình mới sau Hiệp định Paris, khắc phục tư tưởng thụ động trước các hoạt động lấn chiếm, nhấn mạnh phải phát triển thế và lực để chủ động tiến lên giải phóng miền Nam. [6]\n\n4.2. Chủ trương và chỉ đạo Tổng tiến công mùa Xuân 1975\n\nBộ Chính trị họp hai đợt (30/9–8/10/1974 và 8/12/1974–7/1/1975), đề ra kế hoạch giải phóng miền Nam trong hai năm 1975–1976, đồng thời dự kiến giải phóng ngay trong năm 1975 nếu thời cơ xuất hiện. Chiến thắng Phước Long (6/1/1975) củng cố nhận định về thời cơ chiến lược. [1, tr. 230–231]",
+        "charCount": 666
+      },
+      {
+        "chunkId": "C45",
+        "index": 45,
+        "content": "t hiện. Chiến thắng Phước Long (6/1/1975) củng cố nhận định về thời cơ chiến lược. [1, tr. 230–231]\n\nCuộc Tổng tiến công và nổi dậy mùa Xuân 1975 mở đầu bằng Chiến dịch Tây Nguyên, với chiến thắng Buôn Ma Thuột ngày 10/3. Ngày 18/3, Bộ Chính trị quyết định giải phóng miền Nam trong năm 1975; tiếp đó Huế được giải phóng ngày 26/3, Đà Nẵng ngày 29/3. Chiến dịch Hồ Chí Minh bắt đầu ngày 26/4 và kết thúc thắng lợi vào ngày 30/4/1975. [1, tr. 230–233]\n\nÝ nghĩa chỉ đạo: Thắng lợi mùa Xuân 1975 thể hiện sự chủ động chuẩn bị lực lượng, đánh giá đúng chuyển biến tình hình, chọn hướng tiến công và kịp thời chuyển từ kế hoạch hai năm sang quyết tâm giải phóng miền Nam ngay trong năm 1975.\n\nV.",
+        "charCount": 690
+      },
+      {
+        "chunkId": "C46",
+        "index": 46,
+        "content": "g và kịp thời chuyển từ kế hoạch hai năm sang quyết tâm giải phóng miền Nam ngay trong năm 1975.\n\nV. KẾT QUẢ, Ý NGHĨA VÀ ĐÁNH GIÁ\n\n1. Kết quả và ý nghĩa lịch sử\n\nThắng lợi của cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 kết thúc 21 năm kháng chiến chống Mỹ, cứu nước, hoàn thành cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước; mở ra kỷ nguyên hòa bình, thống nhất, cùng đi lên chủ nghĩa xã hội. Thắng lợi có ý nghĩa quốc tế to lớn, cổ vũ phong trào độc lập dân tộc, dân chủ và hòa bình thế giới. [1, tr. 233–234]",
+        "charCount": 526
+      },
+      {
+        "chunkId": "C47",
+        "index": 47,
+        "content": "ĩa quốc tế to lớn, cổ vũ phong trào độc lập dân tộc, dân chủ và hòa bình thế giới. [1, tr. 233–234]\n\nThắng lợi gắn với đường lối lãnh đạo độc lập, tự chủ, đúng đắn, sáng tạo của Đảng; tinh thần yêu nước, sức mạnh đại đoàn kết toàn dân, sự phối hợp chiến đấu giữa hai miền; cùng sự đồng tình và ủng hộ quốc tế. Các nhân tố này được tổng kết từ tiến trình lãnh đạo cuộc kháng chiến. [1, tr. 233–235]\n\n2. Đánh giá đường lối và những hạn chế cần nhận diện\n\nTheo giáo trình, hạn chế trong chỉ đạo thực tiễn gồm có thời điểm đánh giá tương quan lực lượng giữa ta và địch chưa đầy đủ và biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội ở miền Bắc. [1, tr.",
+        "charCount": 671
+      },
+      {
+        "chunkId": "C48",
+        "index": 48,
+        "content": "ầy đủ và biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội ở miền Bắc. [1, tr. 235] Văn kiện Hội nghị Trung ương 21 (1973) cũng kiểm điểm những khuyết điểm trong đánh giá tình hình và chỉ đạo sau Mậu Thân 1968. [6]\n\nTừ những hạn chế đó rút ra yêu cầu đánh giá khách quan tương quan lực lượng, thường xuyên tổng kết thực tiễn và kịp thời bổ sung chủ trương, phương pháp chỉ đạo theo tình hình cụ thể.\n\nVI. BÀI HỌC KINH NGHIỆM\n\nMột là, giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội, huy động sức mạnh toàn dân, cả nước đánh Mỹ. Hai là, tìm ra phương pháp đấu tranh đúng đắn, sáng tạo; thực hiện khởi nghĩa toàn dân, chiến tranh nhân dân và phương pháp cách mạng tổng hợp.",
+        "charCount": 700
+      },
+      {
+        "chunkId": "C49",
+        "index": 49,
+        "content": "ắn, sáng tạo; thực hiện khởi nghĩa toàn dân, chiến tranh nhân dân và phương pháp cách mạng tổng hợp. [1, tr. 235]\n\nBa là, coi trọng công tác tổ chức chiến đấu, sự lãnh đạo của tổ chức đảng các cấp, từng bước tạo thắng lợi đến thắng lợi hoàn toàn. Bốn là, chú trọng xây dựng Đảng, xây dựng lực lượng cách mạng và tranh thủ tối đa sự đồng tình, ủng hộ quốc tế. [1, tr. 235]\n\nKẾT LUẬN\n\nĐường lối kháng chiến chống Mỹ, cứu nước của Đảng giai đoạn 1954–1975 là quá trình bổ sung, phát triển liên tục trong điều kiện đất nước tạm thời chia làm hai miền và các chiến lược chiến tranh của Mỹ ngày càng thay đổi.",
+        "charCount": 603
+      },
+      {
+        "chunkId": "C50",
+        "index": 50,
+        "content": "ều kiện đất nước tạm thời chia làm hai miền và các chiến lược chiến tranh của Mỹ ngày càng thay đổi. Mục tiêu độc lập, thống nhất được giữ vững; nhiệm vụ và phương pháp đấu tranh được điều chỉnh theo từng giai đoạn.\n\nNghị quyết Trung ương 15 (1959) đánh dấu bước chuyển phương pháp đấu tranh ở miền Nam; Hội nghị Trung ương 12 (1965) xác định quyết tâm và phương châm kháng chiến trên phạm vi cả nước; Hội nghị Trung ương 13 (1967) đẩy mạnh đấu tranh ngoại giao, phối hợp với quân sự và chính trị. Hội nghị Trung ương 21 (1973) giữ vững chiến lược tiến công, tạo tiền đề cho quyết tâm giải phóng miền Nam năm 1975.",
+        "charCount": 614
+      },
+      {
+        "chunkId": "C51",
+        "index": 51,
+        "content": "ng 21 (1973) giữ vững chiến lược tiến công, tạo tiền đề cho quyết tâm giải phóng miền Nam năm 1975.\n\nThắng lợi của cuộc kháng chiến gắn với sức mạnh đại đoàn kết toàn dân tộc, sự phối hợp hai miền và các mặt trận đấu tranh, cùng sự ủng hộ quốc tế. Những thành công và hạn chế trong chỉ đạo để lại các bài học quan trọng về độc lập, tự chủ, sáng tạo và đánh giá đúng thực tiễn.\n\nTÀI LIỆU THAM KHẢO\n\n[1] Bộ Giáo dục và Đào tạo (2021). Giáo trình Lịch sử Đảng Cộng sản Việt Nam (dành cho bậc đại học hệ không chuyên lý luận chính trị). NXB Chính trị quốc gia Sự thật, Hà Nội. ISBN 978-604-57-6590-6. Phần sử dụng: tr. 180–235.\n\n[2] Đảng Cộng sản Việt Nam.",
+        "charCount": 652
+      },
+      {
+        "chunkId": "C52",
+        "index": 52,
+        "content": "gia Sự thật, Hà Nội. ISBN 978-604-57-6590-6. Phần sử dụng: tr. 180–235.\n\n[2] Đảng Cộng sản Việt Nam. Nghị quyết Hội nghị Trung ương lần thứ 15 (mở rộng), khóa II (1959). Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[3] Đảng Cộng sản Việt Nam. Niên biểu toàn khóa III, các Hội nghị Trung ương lần thứ 11 và 12 năm 1965. Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[4] Đảng Cộng sản Việt Nam. Nghị quyết số 155-NQ/TW ngày 27/1/1967 về đẩy mạnh đấu tranh ngoại giao, Hội nghị Trung ương 13 khóa III. Văn kiện Đảng Toàn tập, trích tại Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[5] Đảng Cộng sản Việt Nam. Nghị quyết Hội nghị Trung ương lần thứ 14 (tháng 1/1968).",
+        "charCount": 683
+      },
+      {
+        "chunkId": "C53",
+        "index": 53,
+        "content": "ồn chính thức\n\n[5] Đảng Cộng sản Việt Nam. Nghị quyết Hội nghị Trung ương lần thứ 14 (tháng 1/1968). Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức\n\n[6] Đảng Cộng sản Việt Nam. Nghị quyết số 227-NQ/TW ngày 13/10/1973, Hội nghị Trung ương 21 khóa III. Cổng Tư liệu – Văn kiện Đảng. Xem nguồn chính thức",
+        "charCount": 305
+      }
+    ],
+    "status": "Ready",
+    "uploadedAt": "22/11/2026"
+  }
+]

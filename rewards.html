@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Giữ chuỗi học tập, mua Streak Freeze và đổi EduCoins lấy mã ưu đãi đối tác - AI Learning Assistant.">
+    <title>Đổi thưởng | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/rewards.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link active">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-badge">🎁 LEARN-TO-EARN</span>
+                <h1>Chuỗi học tập &amp; Đổi ưu đãi</h1>
+                <p>Duy trì chuỗi học mỗi ngày, tích lũy EduCoins và đổi mã giảm giá từ các thương hiệu đối tác.</p>
+            </div>
+        </section>
+
+        <section class="rewards-section">
+            <div class="container rewards-container">
+
+                <!-- KHU VỰC CHUỖI & VÍ ĐIỂM -->
+                <div class="streak-hub-grid">
+
+                    <!-- Thẻ Chuỗi 7 ngày -->
+                    <article class="hub-card streak-card">
+                        <div class="hub-card-top">
+                            <div class="streak-hero">
+                                <span class="streak-flame">🔥</span>
+                                <div>
+                                    <div class="streak-number"><strong id="streakBigCount">3</strong> ngày liên tiếp</div>
+                                    <p class="streak-sub">Kỷ lục cao nhất: <strong id="longestStreakVal">3</strong> ngày</p>
+                                </div>
+                            </div>
+                            <span class="streak-status-badge" id="streakTodayBadge">Đã giữ chuỗi hôm nay</span>
+                        </div>
+
+                        <div class="week-strip" id="weekStrip"></div>
+
+                        <div class="daily-cap-box">
+                            <div class="daily-cap-head">
+                                <span>Hạn mức EduCoins hôm nay</span>
+                                <strong id="dailyCoinText">0 / 200 🪙</strong>
+                            </div>
+                            <div class="daily-cap-track">
+                                <div class="daily-cap-fill" id="dailyCoinFill"></div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Thẻ Ví EduCoins & Streak Freeze -->
+                    <article class="hub-card wallet-card">
+                        <div class="coin-balance-block">
+                            <span class="balance-label">Số dư khả dụng</span>
+                            <div class="balance-value">
+                                <span>🪙</span>
+                                <strong id="walletCoinBalance">120</strong>
+                                <small>EduCoins</small>
+                            </div>
+                        </div>
+
+                        <div class="freeze-box">
+                            <div class="freeze-info">
+                                <div class="freeze-title">
+                                    <span>🧊 Streak Freeze</span>
+                                    <strong id="freezeCountText">1 / 2</strong>
+                                </div>
+                                <p>Tự động bảo vệ chuỗi khi bạn bỏ lỡ 1 ngày học.</p>
+                            </div>
+                            <button type="button" class="btn btn-outline btn-sm" id="buyFreezeBtn">
+                                Mua • 150 🪙
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- CỬA HÀNG VOUCHER ĐỐI TÁC -->
+                <div class="store-block">
+                    <div class="block-header">
+                        <h2>Cửa hàng mã ưu đãi</h2>
+                        <div class="brand-filters" id="brandFilters">
+                            <button type="button" class="filter-pill active" data-brand="all">Tất cả</button>
+                            <button type="button" class="filter-pill" data-brand="highlands">☕ Highlands Coffee</button>
+                            <button type="button" class="filter-pill" data-brand="shopee">🛍️ Shopee</button>
+                            <button type="button" class="filter-pill" data-brand="fahasa">📖 Fahasa</button>
+                            <button type="button" class="filter-pill" data-brand="grab">🛵 GrabFood</button>
+                        </div>
+                    </div>
+
+                    <div class="vouchers-grid" id="vouchersGrid"></div>
+                </div>
+
+                <!-- KHO VOUCHER CÁ NHÂN & LỊCH SỬ ĐIỂM -->
+                <div class="my-wallet-block">
+                    <div class="wallet-tabs" id="walletTabs">
+                        <button type="button" class="wallet-tab active" data-tab="vouchers">
+                            🎟️ Kho Voucher của tôi (<span id="myVoucherCount">0</span>)
+                        </button>
+                        <button type="button" class="wallet-tab" data-tab="ledger">
+                            📜 Lịch sử EduCoins
+                        </button>
+                    </div>
+
+                    <div class="wallet-panel" id="myVouchersPanel">
+                        <div class="my-vouchers-list" id="myVouchersList"></div>
+                    </div>
+
+                    <div class="wallet-panel" id="ledgerPanel" hidden>
+                        <div class="ledger-list" id="ledgerList"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL XÁC NHẬN ĐỔI VOUCHER -->
+    <div class="redeem-modal" id="redeemModal" hidden>
+        <div class="redeem-backdrop" id="redeemBackdrop"></div>
+        <div class="redeem-dialog" role="dialog" aria-modal="true" aria-labelledby="redeemTitle">
+            <div class="redeem-head">
+                <h3 id="redeemTitle">Xác nhận đổi ưu đãi</h3>
+                <button type="button" class="redeem-close" id="redeemClose" aria-label="Đóng">✕</button>
+            </div>
+            <div class="redeem-body">
+                <div class="redeem-preview" id="redeemPreview"></div>
+                <p class="redeem-note">Mã ưu đãi sẽ được cấp ngay vào <strong>Kho Voucher của tôi</strong> sau khi xác nhận.</p>
+            </div>
+            <div class="redeem-actions">
+                <button type="button" class="btn btn-outline" id="redeemCancelBtn">Hủy</button>
+                <button type="button" class="btn btn-primary" id="redeemConfirmBtn">Xác nhận đổi</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/rewards.js"></script>
+
+</body>
+
+</html>

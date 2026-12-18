@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trợ lý AI chuẩn hóa kiến thức 5 khối và kiểm chứng bằng chứng - AI Learning Assistant.">
+    <title>Trợ lý AI | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link active">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="chatbot-section">
+            <div class="container chatbot-workspace">
+
+                <!-- CỘT TRÁI: TÀI LIỆU & CẤU HÌNH TRA CỨU -->
+                <aside class="chatbot-sidebar">
+
+                    <div class="sidebar-block">
+                        <div class="sidebar-title-row">
+                            <h2>Chế độ tra cứu</h2>
+                        </div>
+                        <div class="mode-switch" id="modeSwitch">
+                            <button type="button" class="mode-btn active" data-mode="document">📄 Tài liệu</button>
+                            <button type="button" class="mode-btn" data-mode="open">🌐 Kiến thức mở</button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-block">
+                        <div class="sidebar-title-row">
+                            <h2>Mức độ giải thích</h2>
+                        </div>
+                        <div class="level-switch" id="levelSwitch">
+                            <button type="button" class="level-btn active" data-level="beginner">🌱 Người mới</button>
+                            <button type="button" class="level-btn" data-level="student">🎓 Sinh viên</button>
+                            <button type="button" class="level-btn" data-level="exam">⚡ Ôn thi nhanh</button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-block">
+                        <div class="sidebar-title-row">
+                            <h2>Độ sâu phản hồi</h2>
+                        </div>
+                        <div class="depth-switch" id="depthSwitch">
+                            <button type="button" class="depth-btn active" data-depth="auto" title="Tự động chọn tốc độ phù hợp theo câu hỏi">
+                                🤖 Tự động
+                            </button>
+                            <button type="button" class="depth-btn" data-depth="fast" title="Trả lời cô đọng trong 5–10 giây">
+                                ⚡ Nhanh (5–10s)
+                            </button>
+                            <button type="button" class="depth-btn" data-depth="deep" title="Phân tích đầy đủ 5 khối trong 30–60 giây">
+                                🔍 Sâu (30–60s)
+                            </button>
+                            <button type="button" class="depth-btn" data-depth="expert" title="Thuật toán, chứng minh, chuyên ngành sâu (tối đa 3 phút)">
+                                🧠 Chuyên ngành (&lt;3p)
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-block">
+                        <div class="sidebar-title-row">
+                            <h2>Tài liệu đang học</h2>
+                            <a href="documents.html" class="sidebar-link">+ Quản lý</a>
+                        </div>
+
+                        <select id="documentSelect" class="doc-select" aria-label="Chọn tài liệu"></select>
+
+                        <div class="selected-document" id="selectedDocumentCard">
+                            <div class="document-icon">📄</div>
+                            <div class="document-info">
+                                <h3 id="selectedDocName">Chưa chọn tài liệu</h3>
+                                <p id="selectedDocMeta">Chọn tài liệu hoặc chuyển sang Kiến thức mở</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-actions">
+                        <button type="button" class="btn btn-outline btn-sm btn-full" id="newChatButton">
+                            + Hội thoại mới
+                        </button>
+                        <button type="button" class="btn btn-primary btn-sm btn-full" id="goQuizButton">
+                            📝 Tạo Quiz từ tài liệu
+                        </button>
+                    </div>
+
+                </aside>
+
+                <!-- CỘT GIỮA: KHUNG HỎI ĐÁP & THẺ TRI THỨC 5 KHỐI -->
+                <section class="chatbot-container">
+
+                    <div class="chat-header">
+                        <div class="chat-header-left">
+                            <div class="ai-avatar">AI</div>
+                            <div>
+                                <h2>AI Learning Assistant</h2>
+                                <span class="ai-status" id="chatStatusBadge">Chuẩn hóa 5 khối • Kiểm chứng nguồn gốc</span>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-evidence-toggle" id="toggleEvidencePanel">
+                            📑 Bằng chứng (<span id="evidenceCount">0</span>)
+                        </button>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages"></div>
+
+                    <div class="chat-suggestions" id="chatSuggestions">
+                        <button type="button" class="suggestion-button">Tóm tắt nội dung chính của tài liệu</button>
+                        <button type="button" class="suggestion-button">Giải thích khái niệm trọng tâm cho người mới</button>
+                        <button type="button" class="suggestion-button">Liệt kê các thuật ngữ quan trọng cần nhớ</button>
+                    </div>
+
+                    <form class="chat-input-area" id="chatForm">
+                        <input
+                            type="text"
+                            id="chatInput"
+                            placeholder="Đặt câu hỏi về tài liệu hoặc kiến thức..."
+                            autocomplete="off"
+                            required
+                        >
+                        <button type="submit" class="btn btn-primary" id="sendButton">Gửi</button>
+                    </form>
+
+                </section>
+
+                <!-- CỘT PHẢI: TRÌNH ĐỐI CHIẾU BẰNG CHỨNG GỐC (EVIDENCE VIEWER) -->
+                <aside class="evidence-panel" id="evidencePanel">
+                    <div class="evidence-panel-header">
+                        <div>
+                            <h3>Đối chiếu đoạn gốc</h3>
+                            <p id="evidenceDocLabel">Các đoạn truy xuất gần nhất</p>
+                        </div>
+                        <button type="button" class="evidence-close-btn" id="closeEvidencePanel" aria-label="Đóng">✕</button>
+                    </div>
+                    <div class="evidence-panel-body" id="evidencePanelBody">
+                        <div class="evidence-empty">
+                            Đặt câu hỏi ở chế độ Tài liệu để xem các đoạn bằng chứng được đối chiếu.
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/chatbot.js"></script>
+
+</body>
+
+</html>

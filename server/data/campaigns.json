@@ -1,0 +1,89 @@
+[
+  {
+    "id": "cmp-hl-20k",
+    "brand": "highlands",
+    "brandName": "Highlands Coffee",
+    "icon": "☕",
+    "title": "Giảm 20.000đ đơn từ 45.000đ",
+    "desc": "Áp dụng cho tất cả thức uống Trà & Freeze tại cửa hàng toàn quốc.",
+    "cost": 100,
+    "minStreak": 1,
+    "validDays": 30,
+    "status": "active",
+    "codes": [
+      {
+        "code": "HL20-A8K2-9M4P",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      },
+      {
+        "code": "HL20-B4N7-2Q8R",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      },
+      {
+        "code": "HL20-C9X1-5T3V",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      }
+    ],
+    "createdAt": "2026-11-21T20:16:13.047Z"
+  },
+  {
+    "id": "cmp-sp-30k",
+    "brand": "shopee",
+    "brandName": "Shopee",
+    "icon": "🛍️",
+    "title": "Voucher giảm 30.000đ đơn từ 99.000đ",
+    "desc": "Áp dụng ngành hàng Sách, Văn phòng phẩm và Phụ kiện công nghệ.",
+    "cost": 150,
+    "minStreak": 3,
+    "validDays": 30,
+    "status": "active",
+    "codes": [
+      {
+        "code": "SP30-E5W9-7K2L",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      },
+      {
+        "code": "SP30-F3Z6-4P8M",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      }
+    ],
+    "createdAt": "2026-11-21T20:16:13.047Z"
+  },
+  {
+    "id": "cmp-fhs-25k",
+    "brand": "fahasa",
+    "brandName": "Fahasa",
+    "icon": "📖",
+    "title": "Giảm 25.000đ mua giáo trình & sách",
+    "desc": "Áp dụng trực tuyến tại Fahasa.com và hệ thống nhà sách Fahasa.",
+    "cost": 120,
+    "minStreak": 2,
+    "validDays": 45,
+    "status": "active",
+    "codes": [
+      {
+        "code": "FHS25-H7D4-3N9W",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      },
+      {
+        "code": "FHS25-J2R8-6Y1B",
+        "status": "available",
+        "claimedBy": null,
+        "claimedAt": null
+      }
+    ],
+    "createdAt": "2026-11-21T20:16:13.047Z"
+  }
+]

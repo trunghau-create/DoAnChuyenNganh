@@ -1,0 +1,35 @@
+[
+  {
+    "id": "u-1797324150590",
+    "fullName": "student@ailearning.vn",
+    "email": "trunghautranho@gmail.com",
+    "passwordHash": "3d4015c3ffaa7f180f9ba4214badec38:055de4a9fbc2137964ddce95ca412a970d82f139aabf3c53807cd8c070b093c2f231546415eb9ce353cc043ece67fb81536fff7c55e921547bc5193b3994028b",
+    "role": "student",
+    "status": "active",
+    "coins": 120,
+    "streak": 0,
+    "createdAt": "2026-12-15T08:42:30.654Z"
+  },
+  {
+    "id": "u-1795294833645",
+    "fullName": "admin@ailearning.vn",
+    "email": "trunghautranho5@gmail.com",
+    "passwordHash": "e498653a1e836e174a57b9e5cc181843:d78a57d60f08b495da9f4d38643b64d734b47e93bfd73759359601f7d828e0e739d7aa73bf6ff029da45f5b6e3a415887e37ae29f9ca2e44d2a9d842f955fa08",
+    "role": "student",
+    "status": "suspended",
+    "coins": 120,
+    "streak": 0,
+    "createdAt": "2026-11-21T21:00:33.675Z"
+  },
+  {
+    "id": "u-admin-01",
+    "fullName": "Quản trị viên Hệ thống",
+    "email": "admin@ailearning.vn",
+    "passwordHash": "101f91408867f352c8b4f8ccd75ce2c3:b4924e541b5dceaa33553c08f5eaced8effbdd4cee2d7b0523868a6f6ee0ff22136197a4a4d3835496506f444eb51be53f4fd91cde5d414a982b6c0fe9c6b934",
+    "role": "super_admin",
+    "status": "active",
+    "coins": 999,
+    "streak": 14,
+    "createdAt": "2026-11-21T20:16:13.231Z"
+  }
+]

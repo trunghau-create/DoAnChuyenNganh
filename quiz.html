@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kiểm tra kiến thức, giải thích kèm bằng chứng và tích điểm EduCoins - AI Learning Assistant.">
+    <title>Quiz | AI Learning Assistant</title>
+
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem("ai_theme") || "light";
+            document.documentElement.setAttribute("data-theme", savedTheme);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AI</span>
+                <span class="logo-text">AI Learning Assistant</span>
+            </a>
+
+            <nav class="navbar" id="mainNavbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Trang chủ</a></li>
+                    <li class="nav-item"><a href="documents.html" class="nav-link">Tài liệu</a></li>
+                    <li class="nav-item"><a href="chatbot.html" class="nav-link">Trợ lý AI</a></li>
+                    <li class="nav-item"><a href="quiz.html" class="nav-link active">Quiz</a></li>
+                    <li class="nav-item"><a href="rewards.html" class="nav-link">Đổi thưởng</a></li>
+                    <li class="nav-item"><a href="statistics.html" class="nav-link">Thống kê</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <a href="rewards.html" class="gamify-bar">
+                    <span class="gamify-pill streak-pill" id="headerStreakPill">
+                        <span>🔥</span>
+                        <strong id="headerStreakCount">3</strong>
+                    </span>
+                    <span class="gamify-pill coin-pill" id="headerCoinPill">
+                        <span>🪙</span>
+                        <strong id="headerCoinCount">120</strong>
+                    </span>
+                </a>
+
+                <button type="button" class="theme-toggle" aria-label="Chuyển đổi giao diện sáng tối">
+                    <span class="theme-toggle-track">
+                        <span class="theme-toggle-thumb"></span>
+                    </span>
+                    <span class="theme-toggle-label">Sáng</span>
+                </button>
+
+                <div class="header-actions">
+                    <a href="login.html" class="btn btn-outline btn-sm">Đăng nhập</a>
+                    <a href="register.html" class="btn btn-primary btn-sm">Đăng ký</a>
+                </div>
+
+                <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+            <div class="container">
+                <span class="section-badge">🧠 AI QUIZ &amp; SM-2</span>
+                <h1>Kiểm tra kiến thức</h1>
+                <p>Tạo đề từ tài liệu đã tải hoặc chủ đề tự chọn. Đạt từ 70% nhận ngay +30 EduCoins và giữ chuỗi học tập.</p>
+            </div>
+        </section>
+
+        <section class="quiz-section">
+            <div class="container quiz-wrapper">
+
+                <!-- MÀN HÌNH 1: THIẾT LẬP BÀI QUIZ -->
+                <div class="quiz-setup-card" id="quizSetupView">
+                    <div class="setup-header">
+                        <h2>Tạo bài kiểm tra mới</h2>
+                        <span class="reward-chip">Đạt ≥ 70% • +30 🪙 • 🔥 Giữ chuỗi</span>
+                    </div>
+
+                    <form id="quizSetupForm" class="setup-grid">
+                        <div class="setup-field">
+                            <label for="quizSourceSelect">Nguồn câu hỏi</label>
+                            <select id="quizSourceSelect"></select>
+                        </div>
+
+                        <div class="setup-field">
+                            <label for="quizTopicInput">Chủ đề trọng tâm (tùy chọn)</label>
+                            <input
+                                type="text"
+                                id="quizTopicInput"
+                                placeholder="VD: Chương 1, Mạng máy tính, Thuật toán..."
+                            >
+                        </div>
+
+                        <div class="setup-field">
+                            <label for="quizCountSelect">Số lượng câu hỏi</label>
+                            <select id="quizCountSelect">
+                                <option value="3">3 câu (Nhanh)</option>
+                                <option value="5" selected>5 câu (Tiêu chuẩn)</option>
+                                <option value="8">8 câu (Nâng cao)</option>
+                            </select>
+                        </div>
+
+                        <div class="setup-field">
+                            <label for="quizDifficultySelect">Mức độ khó</label>
+                            <select id="quizDifficultySelect">
+                                <option value="easy">Cơ bản</option>
+                                <option value="medium" selected>Trung bình</option>
+                                <option value="hard">Chuyên sâu</option>
+                            </select>
+                        </div>
+
+                        <div class="setup-actions">
+                            <button type="submit" class="btn btn-primary btn-large" id="generateQuizBtn">
+                                ✨ Tạo bài Quiz bằng AI
+                            </button>
+                            <button type="button" class="btn btn-outline btn-large" id="quickDemoQuizBtn">
+                                ⚡ Làm nhanh bộ đề mẫu
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Danh sách chủ đề yếu cần ôn lại -->
+                    <div class="weak-topics-box" id="weakTopicsBox" hidden>
+                        <h3>🎯 Chủ đề cần ôn tập (SM-2)</h3>
+                        <div class="weak-topics-list" id="weakTopicsList"></div>
+                    </div>
+                </div>
+
+                <!-- MÀN HÌNH 2: LÀM BÀI TƯƠNG TÁC KIỂU DUOLINGO -->
+                <div class="quiz-play-card" id="quizPlayView" hidden>
+
+                    <div class="play-top-bar">
+                        <button type="button" class="play-exit-btn" id="exitQuizBtn" aria-label="Thoát bài">✕</button>
+
+                        <div class="play-progress-track">
+                            <div class="play-progress-fill" id="playProgressFill"></div>
+                        </div>
+
+                        <div class="play-meta-pills">
+                            <span class="meta-pill" id="playCounter">1 / 5</span>
+                            <span class="meta-pill timer-pill" id="playTimer">00:00</span>
+                        </div>
+                    </div>
+
+                    <div class="play-topic-row">
+                        <span class="topic-tag" id="playQuizTitle">Quiz</span>
+                        <span class="combo-tag" id="playComboTag" hidden>🔥 Combo x2</span>
+                    </div>
+
+                    <div class="play-question-area">
+                        <h2 id="playQuestionText"></h2>
+                    </div>
+
+                    <div class="play-options-grid" id="playOptionsGrid"></div>
+
+                    <!-- Thanh phản hồi kết quả + Bằng chứng gốc -->
+                    <div class="play-feedback-bar" id="playFeedbackBar" hidden>
+                        <div class="feedback-main">
+                            <strong id="feedbackStatusText"></strong>
+                            <p id="feedbackExplainText"></p>
+                            <div class="feedback-citation" id="feedbackCitation" hidden></div>
+                        </div>
+                    </div>
+
+                    <div class="play-footer-actions">
+                        <button type="button" class="btn btn-primary btn-large play-action-btn" id="checkAnswerBtn" disabled>
+                            Kiểm tra đáp án
+                        </button>
+                        <button type="button" class="btn btn-primary btn-large play-action-btn" id="nextQuestionBtn" hidden>
+                            Câu tiếp theo →
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- MÀN HÌNH 3: KẾT QUẢ & NHẬN THƯỞNG -->
+                <div class="quiz-result-card" id="quizResultView" hidden>
+                    <div class="result-badge" id="resultEmoji">🏆</div>
+                    <h2 id="resultHeadline">Hoàn thành bài kiểm tra!</h2>
+                    <p class="result-subtitle" id="resultSubtitle"></p>
+
+                    <div class="result-metrics">
+                        <div class="metric-box">
+                            <span>Điểm số</span>
+                            <strong id="resultScoreValue">0%</strong>
+                        </div>
+                        <div class="metric-box">
+                            <span>Số câu đúng</span>
+                            <strong id="resultCorrectValue">0/5</strong>
+                        </div>
+                        <div class="metric-box">
+                            <span>Thời gian</span>
+                            <strong id="resultTimeValue">00:00</strong>
+                        </div>
+                        <div class="metric-box reward-metric">
+                            <span>Thưởng nhận được</span>
+                            <strong id="resultRewardValue">+0 🪙</strong>
+                        </div>
+                    </div>
+
+                    <div class="result-review-list" id="resultReviewList"></div>
+
+                    <div class="result-actions">
+                        <button type="button" class="btn btn-primary btn-large" id="retryQuizBtn">
+                            🔄 Tạo bài Quiz mới
+                        </button>
+                        <a href="rewards.html" class="btn btn-outline btn-large">
+                            🎁 Đổi mã ưu đãi
+                        </a>
+                        <a href="statistics.html" class="btn btn-outline btn-large">
+                            📊 Xem thống kê
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 AI Learning Assistant - Trần Hồ Trung Hậu.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+
+</body>
+
+</html>
