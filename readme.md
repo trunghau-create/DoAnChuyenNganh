@@ -4,7 +4,7 @@
 
 - **Sinh viên thực hiện:** Trần Hồ Trung Hậu (MSSV: `3120224053`)
 - **Giảng viên hướng dẫn:** Phạm Dương Thu Hằng
-- **Video demo giao diện & chức năng:** *(Dán link video demo của bạn vào đây sau khi quay)*
+- **Video demo giao diện & chức năng:** *([(https://youtu.be/JImoZnnka8k)])*
 
 ## Tính năng chính
 
